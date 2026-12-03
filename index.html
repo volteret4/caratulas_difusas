@@ -156,17 +156,17 @@ footer a{color:var(--muted)}
     <p>Teclas <b>1–4</b> para responder, <b>Enter</b> para seguir.</p>
     <div class="modes">
       <button class="mode active" data-mode="classic">Discos clásicos</button>
-      <button class="mode" data-mode="lastfm">Mi Last.fm</button>
+      <button class="mode" data-mode="lastfm">Mi ListenBrainz</button>
     </div>
     <form id="lfForm" class="lf hidden" onsubmit="return false">
-      <label>Usuario de Last.fm<input id="lfUser" name="username" placeholder="tu_usuario" autocapitalize="off" spellcheck="false"></label>
+      <label>Usuario de ListenBrainz<input id="lfUser" name="username" placeholder="tu_usuario" autocapitalize="off" spellcheck="false"></label>
       <label>Periodo
         <select id="lfPeriod">
-          <option value="7day">Última semana</option>
-          <option value="1month">Último mes</option>
-          <option value="3month" selected>Últimos 3 meses</option>
-          <option value="6month">Últimos 6 meses</option>
-          <option value="12month">Último año</option>
+          <option value="7day">Semana pasada</option>
+          <option value="1month">Mes pasado</option>
+          <option value="3month" selected>Trimestre pasado</option>
+          <option value="6month">Semestre pasado</option>
+          <option value="12month">Año pasado</option>
           <option value="overall">Siempre</option>
         </select>
       </label>
@@ -236,12 +236,13 @@ footer a{color:var(--muted)}
   </section>
 </main>
 
-<footer>Portadas vía iTunes Search API y Last.fm · <a href="https://github.com/volteret4/caratulas_difusas">código</a></footer>
+<footer>Portadas vía Cover Art Archive e iTunes Search API · escuchas de ListenBrainz · <a href="https://github.com/volteret4/caratulas_difusas">código</a></footer>
 
 <script>
 const MAX_POINTS = 1000, MIN_POINTS = 100;
-const LASTFM_API_KEY = "de2f8bfff3ddd42fb7fc1c47ccfa945a";
-const LF_PLACEHOLDER = "2a96cbd8b46e442fc41c2b86b821562f"; // imagen "sin portada" de Last.fm
+// Last.fm cerró su API gratuita en diciembre de 2026: las escuchas salen de ListenBrainz
+// (estadísticas ya calculadas, se actualizan a diario) y las portadas de Cover Art Archive.
+const LB_RANGES = { "7day": "week", "1month": "month", "3month": "quarter", "6month": "half_yearly", "12month": "year", "overall": "all_time" };
 const DEFAULTS = { effect: "blur", intensity: 5, roundTime: 20, game: "rounds", rounds: 10, total: 120, penalty: 0, weight: 0 };
 const EFFECT_NAMES = { blur: "Desenfoque", frost: "Esmerilado", pixel: "Píxeles", bits: "Bits" };
 
@@ -389,14 +390,16 @@ async function itunesCover(artist, album){
 }
 
 async function loadLastfm(user, period, onExtra){
-  const q = new URLSearchParams({ method: "user.gettopalbums", user, period, limit: 60, api_key: LASTFM_API_KEY, format: "json" });
-  const r = await (await fetch(`https://ws.audioscrobbler.com/2.0/?${q}`)).json();
-  if (r.error) throw new Error(r.error === 6 ? `No existe el usuario «${user}» en Last.fm` : r.message);
-  const list = (r.topalbums?.album || []).map(a => {
-    const im = (a.image || []).find(i => i.size === "extralarge")?.["#text"] || "";
-    const ok = im && !im.includes(LF_PLACEHOLDER);
-    return { artist: a.artist.name, album: a.name, plays: +a.playcount || 0, cover: ok ? im.replace(/\/\d+x\d+\//, "/600x600/") : null };
-  });
+  const q = new URLSearchParams({ range: LB_RANGES[period] || "quarter", count: 60 });
+  const res = await fetch(`https://api.listenbrainz.org/1/stats/user/${encodeURIComponent(user)}/release-groups?${q}`);
+  if (res.status === 404) throw new Error(`No existe el usuario «${user}» en ListenBrainz`);
+  if (res.status === 204) throw new Error("ListenBrainz aún no ha calculado las estadísticas de ese usuario para ese periodo");
+  const r = await res.json();
+  if (!res.ok) throw new Error(r.error || `ListenBrainz respondió ${res.status}`);
+  const list = (r.payload?.release_groups || []).map(a => ({
+    artist: a.artist_name, album: a.release_group_name, plays: +a.listen_count || 0,
+    cover: a.caa_id && a.caa_release_mbid ? `https://coverartarchive.org/release/${a.caa_release_mbid}/${a.caa_id}-500.jpg` : null
+  }));
   // rango según el orden de escuchas de la lista completa (0 = el más escuchado)
   const seen = new Set();
   const uniq = list.filter(a => { const k = (a.artist + "|" + a.album).toLowerCase(); return !seen.has(k) && seen.add(k); });
@@ -451,7 +454,7 @@ async function startClicked(){
   $("err").textContent = "";
   if (mode === "classic") { pool = albums; return startGame(); }
   const user = $("lfUser").value.trim(), period = $("lfPeriod").value;
-  if (!user) { $("err").textContent = "Escribe un usuario de Last.fm"; $("lfUser").focus(); return; }
+  if (!user) { $("err").textContent = "Escribe un usuario de ListenBrainz"; $("lfUser").focus(); return; }
   const btn = $("startBtn"); btn.disabled = true; btn.textContent = "Cargando discos…";
   try {
     let gamePool = null;
@@ -464,7 +467,7 @@ async function startClicked(){
     window.history.replaceState(null, "", `?user=${encodeURIComponent(user)}&period=${period}`);
     startGame();
   } catch (e) {
-    $("err").textContent = e.message || "No se pudo conectar con Last.fm";
+    $("err").textContent = e.message || "No se pudo conectar con ListenBrainz";
   } finally { btn.disabled = false; btn.textContent = "Jugar"; }
 }
 
@@ -501,8 +504,8 @@ function loadImage(src){
   }
   return imgCache.get(src);
 }
-// versión de 300 px: Last.fm la tiene casi siempre en caché; la de 600 la genera al vuelo (1–8 s la primera vez)
-const smallOf = url => url.replace("/600x600/", "/300x300/").replace("600x600bb", "300x300bb");
+// versión pequeña, que llega antes: Cover Art Archive (500 → 250) e iTunes (600 → 300)
+const smallOf = url => url.replace(/-500\.jpg$/, "-250.jpg").replace("600x600bb", "300x300bb");
 const delay = ms => new Promise(r => setTimeout(r, ms));
 function prefetchAhead(n = 3){
   if (queue.length < n) queue.push(...shuffle(pool.filter(a => a !== current && !queue.includes(a))));
