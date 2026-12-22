@@ -1,0 +1,2396 @@
+{
+ "sites": [
+  {
+   "id": "rollingstone",
+   "name": "Rolling Stone",
+   "url": "https://www.rollingstone.com/music/music-lists/best-album-covers-1235035232/",
+   "ranked": true
+  },
+  {
+   "id": "billboard",
+   "name": "Billboard",
+   "url": "https://www.billboard.com/photos/best-album-covers-of-all-time/",
+   "ranked": true
+  },
+  {
+   "id": "udiscover",
+   "name": "uDiscover Music",
+   "url": "https://www.udiscovermusic.com/stories/the-100-greatest-album-covers/",
+   "ranked": true
+  },
+  {
+   "id": "musicradar",
+   "name": "MusicRadar",
+   "url": "https://www.musicradar.com/news/guitars/the-50-greatest-album-covers-of-all-time-444093",
+   "ranked": true
+  },
+  {
+   "id": "topradio",
+   "name": "Top Radio",
+   "url": "https://www.topradio.es/statics/articles/portadas-de-albumes-en-espanol-mas-iconicas.html",
+   "ranked": false,
+   "lang": "es"
+  },
+  {
+   "id": "ticketea",
+   "name": "Plantastic (Ticketea)",
+   "url": "http://blog.ticketea.com/mejores-portadas-discos-espanoles",
+   "ranked": false,
+   "lang": "es"
+  },
+  {
+   "id": "viniland",
+   "name": "Viniland",
+   "url": "https://viniland.me/2017/06/29/cinco-portadas-iconicas-del-pop-espanol/",
+   "ranked": false,
+   "lang": "es"
+  },
+  {
+   "id": "bandaelastica",
+   "name": "La Banda Elástica",
+   "url": "https://labandaelastica.com/listas/discos-de-rock-en-espanol-el-origen-secreto-de-las-portadas/",
+   "ranked": false,
+   "lang": "es"
+  },
+  {
+   "id": "canalcapital",
+   "name": "Canal Capital",
+   "url": "https://www.canalcapital.gov.co/actualidad/15-portadas-iconicas-que-cambiaron-la-historia-de-la-musica/",
+   "ranked": false,
+   "lang": "es"
+  }
+ ],
+ "albums": [
+  {
+   "artist": "Joy Division",
+   "album": "Unknown Pleasures",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/13/90/c0/1390c072-4249-3739-7b3d-fd73ee4a5698/825646562831.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 1,
+    "billboard": 19,
+    "udiscover": 63,
+    "musicradar": 8,
+    "canalcapital": 10
+   }
+  },
+  {
+   "artist": "The Beatles",
+   "album": "Abbey Road",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/53/43/485343e3-dd6a-0034-faec-f4b6403f8108/13UMGIM63890.rgb.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 2,
+    "billboard": 2,
+    "udiscover": 70,
+    "musicradar": 26
+   }
+  },
+  {
+   "artist": "Sly & The Family Stone",
+   "album": "There's a Riot Goin' On",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e1/54/d7/e154d7bf-7eb9-b674-1a97-cfe192952b5b/886445314007.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 3,
+    "musicradar": 24
+   }
+  },
+  {
+   "artist": "Pink Floyd",
+   "album": "The Dark Side of the Moon",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e635a8510c1a74bc089b3566ebbb9cb8/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 4,
+    "billboard": 6,
+    "musicradar": 1,
+    "canalcapital": 2
+   }
+  },
+  {
+   "artist": "The Notorious B.I.G.",
+   "album": "Ready to Die",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7143c2cd04a78c9c969d230c69465a03/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 5,
+    "billboard": 4
+   }
+  },
+  {
+   "artist": "Patti Smith",
+   "album": "Horses",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/cd/a8/0bcda80a-0046-aa13-1416-71d844dfb711/886445500394.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 6,
+    "billboard": 3,
+    "udiscover": 11,
+    "musicradar": 45
+   }
+  },
+  {
+   "artist": "Funkadelic",
+   "album": "Maggot Brain",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3cdc3b80eeb212b6775223081bd26d2c/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 7,
+    "billboard": 81,
+    "udiscover": 62
+   }
+  },
+  {
+   "artist": "The Clash",
+   "album": "London Calling",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1dbb7d7bee08ed2b18deabffd675bd36/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 8,
+    "billboard": 16,
+    "udiscover": 2,
+    "musicradar": 4,
+    "canalcapital": 8
+   }
+  },
+  {
+   "artist": "Cyndi Lauper",
+   "album": "She's So Unusual",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8a/8c/13/8a8c13e0-06af-1710-7b7d-ebec65fb8361/074643893022.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 9,
+    "billboard": 7
+   }
+  },
+  {
+   "artist": "Nirvana",
+   "album": "Nevermind",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f0282817b697279e56df13909962a54a/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 10,
+    "billboard": 14,
+    "udiscover": 23,
+    "musicradar": 2,
+    "canalcapital": 4
+   }
+  },
+  {
+   "artist": "The Velvet Underground",
+   "album": "The Velvet Underground & Nico",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/92/93/39/9293397f-a707-237e-ec7e-0ca613a67e3c/06UMGIM04143.rgb.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 11,
+    "billboard": 1,
+    "udiscover": 87,
+    "musicradar": 13,
+    "canalcapital": 3
+   }
+  },
+  {
+   "artist": "Kendrick Lamar",
+   "album": "To Pimp a Butterfly",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b5/a6/91/b5a69171-5232-3d5b-9c15-8963802f83dd/15UMGIM15814.rgb.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 12,
+    "billboard": 15,
+    "udiscover": 7,
+    "canalcapital": 13
+   }
+  },
+  {
+   "artist": "Hole",
+   "album": "Live Through This",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2d263bd2b6446abf01ac7b668ba76b34/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 13,
+    "billboard": 13
+   }
+  },
+  {
+   "artist": "The Beatles",
+   "album": "Sgt. Pepper's Lonely Hearts Club Band",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6f/79/8d/6f798d84-7475-8525-fc91-f7b51b2b5a9b/00602567725428.rgb.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 14,
+    "billboard": 11,
+    "udiscover": 4,
+    "musicradar": 3,
+    "canalcapital": 1
+   }
+  },
+  {
+   "artist": "Beyoncé",
+   "album": "Lemonade",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bb119e6869e38e386abf276eef6fe1c2/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 15,
+    "billboard": 99
+   }
+  },
+  {
+   "artist": "Nas",
+   "album": "Illmatic",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b9/eb/cc/b9ebccbc-5ba4-2cdb-5332-b065739abd9a/886444567619.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 16,
+    "billboard": 12
+   }
+  },
+  {
+   "artist": "Carole King",
+   "album": "Tapestry",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/68/b6/0e/68b60e89-9d41-e8a1-bba2-05c750f0832b/dj.hwpyamqm.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 17,
+    "billboard": 90
+   }
+  },
+  {
+   "artist": "The Who",
+   "album": "Who's Next",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a5/e7/70/a5e7703c-4e30-da7a-a319-2d3caef42c0e/23UM1IM04872.rgb.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 18,
+    "udiscover": 22
+   }
+  },
+  {
+   "artist": "Outkast",
+   "album": "Stankonia",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d6/21/fb/d621fbde-c099-6794-7102-2692f10c4dbb/886448814283.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 19,
+    "billboard": 75
+   }
+  },
+  {
+   "artist": "Black Sabbath",
+   "album": "Black Sabbath",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6f/4f/3a/6f4f3a7d-8bad-c8a9-c65f-c525170aa1ed/0602537422630.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 20
+   }
+  },
+  {
+   "artist": "Bad Bunny",
+   "album": "YHLQMDLG",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0a6f32569d4785c5ef82f581086f4302/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 21
+   }
+  },
+  {
+   "artist": "Ramones",
+   "album": "Ramones",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/eb/c0/ab/ebc0ab80-e4df-08fd-64fd-e3c464e6c607/603497909629.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 22,
+    "billboard": 23,
+    "udiscover": 15,
+    "musicradar": 33
+   }
+  },
+  {
+   "artist": "The Beatles",
+   "album": "The Beatles (The White Album)",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f8b236243adae6bc187d27157bc61ae9/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 23,
+    "musicradar": 7
+   }
+  },
+  {
+   "artist": "Ol' Dirty Bastard",
+   "album": "Return to the 36 Chambers: The Dirty Version",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/786388d368900f66f05bd3831bda4ff8/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 24,
+    "udiscover": 97
+   }
+  },
+  {
+   "artist": "Fleetwood Mac",
+   "album": "Rumours",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/13/ba/4d13bac3-d3d5-7581-2c74-034219eadf2b/081227970949.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 25,
+    "billboard": 66,
+    "udiscover": 34,
+    "musicradar": 27
+   }
+  },
+  {
+   "artist": "SZA",
+   "album": "SOS",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/328d68300e654b21831b261e413780e0/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 26,
+    "billboard": 42
+   }
+  },
+  {
+   "artist": "Prince",
+   "album": "Dirty Mind",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1930565cf2a2150663b6b093e295cd55/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 27,
+    "billboard": 84
+   }
+  },
+  {
+   "artist": "The Rolling Stones",
+   "album": "Sticky Fingers",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cf61e42ee4036325e8d151489e6f38f7/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 28,
+    "billboard": 24,
+    "musicradar": 11,
+    "canalcapital": 5
+   }
+  },
+  {
+   "artist": "Sex Pistols",
+   "album": "Never Mind the Bollocks, Here's the Sex Pistols",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/575828a67a039569e32cc217c50e3346/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 29,
+    "billboard": 36,
+    "musicradar": 14
+   }
+  },
+  {
+   "artist": "Madvillain",
+   "album": "Madvillainy",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/22d68d10ed024e92b65d010d5df24c04/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 30
+   }
+  },
+  {
+   "artist": "David Bowie",
+   "album": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5f/fa/56/5ffa56c2-ea1f-7a17-6bad-192ff9b6476d/825646124206.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 31
+   }
+  },
+  {
+   "artist": "Yes",
+   "album": "Relayer",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music32/v4/f3/58/f8/f358f81c-7ad8-3f17-e088-6cada3cc6841/mzm.iihpxdby.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 32,
+    "udiscover": 13
+   }
+  },
+  {
+   "artist": "Elvis Presley",
+   "album": "50,000,000 Elvis Fans Can't Be Wrong",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/24de00adefc1b94746ef3aca5c514bd4/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 33,
+    "udiscover": 76
+   }
+  },
+  {
+   "artist": "Talking Heads",
+   "album": "Remain in Light",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/87/5f/5b/mzi.zzquknhm.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 34,
+    "musicradar": 25
+   }
+  },
+  {
+   "artist": "Bob Marley & The Wailers",
+   "album": "Catch a Fire",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f10f1058ef12ae8f0e24b5adc3850816/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 35,
+    "musicradar": 35
+   }
+  },
+  {
+   "artist": "Public Enemy",
+   "album": "Fear of a Black Planet",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9226a707bd40eba64f0d27758d3ed3ab/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 36,
+    "billboard": 8
+   }
+  },
+  {
+   "artist": "Bob Dylan",
+   "album": "The Freewheelin' Bob Dylan",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/452ff6b4b0fcf21d2d2506266b2c2a2b/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 37,
+    "musicradar": 47
+   }
+  },
+  {
+   "artist": "KISS",
+   "album": "Alive!",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/76721d3183ee7e96bf8b0f604d124d4c/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 38
+   }
+  },
+  {
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin IV",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5c/15/9b/5c159b27-95ca-b9a7-84e3-28e795fffd39/dj.kvkrpptq.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 39
+   }
+  },
+  {
+   "artist": "Duran Duran",
+   "album": "Rio",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/95328423ee098512411da0205f54b0d0/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 40,
+    "billboard": 20
+   }
+  },
+  {
+   "artist": "Miles Davis",
+   "album": "Bitches Brew",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bbc96da10e597caa2cb32e98f9af037a/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 41,
+    "billboard": 21,
+    "udiscover": 26,
+    "musicradar": 48
+   }
+  },
+  {
+   "artist": "Bruce Springsteen",
+   "album": "Born in the U.S.A.",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/72/68/327268ba-b9dd-b322-2a16-bdd0212df48c/074643865326.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 42,
+    "billboard": 31
+   }
+  },
+  {
+   "artist": "Young Thug",
+   "album": "Jeffery",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bc5cf2886a938c630606f1544ae617d3/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 43,
+    "billboard": 59
+   }
+  },
+  {
+   "artist": "Liz Phair",
+   "album": "Exile in Guyville",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2eb37a8d3b94e66df28ac1936aa88695/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 44
+   }
+  },
+  {
+   "artist": "The Roots",
+   "album": "Things Fall Apart",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/007631825db54da10ec22539b330712c/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 45,
+    "billboard": 46
+   }
+  },
+  {
+   "artist": "The Rolling Stones",
+   "album": "Some Girls",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4daeaee9a15329dc861f62976d0cbb7c/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 46
+   }
+  },
+  {
+   "artist": "Roxy Music",
+   "album": "For Your Pleasure",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0366158cb7af9c2904f71d6692e07f65/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 47,
+    "billboard": 71
+   }
+  },
+  {
+   "artist": "Eric B. & Rakim",
+   "album": "Paid in Full",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2868f109d1dd268995b82c5d6c1bc47e/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 48,
+    "udiscover": 64
+   }
+  },
+  {
+   "artist": "Calle 13",
+   "album": "Calle 13",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/56f4c7cb929e8749207d0c06d9b9ba19/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 49
+   }
+  },
+  {
+   "artist": "Pet Shop Boys",
+   "album": "Actually",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/57939be5e72e576765491b2170c6617c/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 50
+   }
+  },
+  {
+   "artist": "David Bowie",
+   "album": "Diamond Dogs",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/779c05cc649af895fd1687c099a02d28/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 51,
+    "musicradar": 44
+   }
+  },
+  {
+   "artist": "Sleater-Kinney",
+   "album": "The Hot Rock",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/83c7696a663dfcf351e4e7d652e2a9cb/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 52
+   }
+  },
+  {
+   "artist": "Judas Priest",
+   "album": "British Steel",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/312b80288236fe0ed1ede3b921501305/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 53,
+    "billboard": 18
+   }
+  },
+  {
+   "artist": "Björk",
+   "album": "Homogenic",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/767ed9448afc5f293cd951da92ae5b3d/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 54
+   }
+  },
+  {
+   "artist": "A Tribe Called Quest",
+   "album": "The Low End Theory",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/08793909075a6d5f812fdfab902f03b0/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 55,
+    "billboard": 28
+   }
+  },
+  {
+   "artist": "T. Rex",
+   "album": "Electric Warrior",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a62a4b277759f16a2c962472213f6aea/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 56
+   }
+  },
+  {
+   "artist": "Lana Del Rey",
+   "album": "Norman Fucking Rockwell!",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c0f4f022fa51f13e877aae2e758e241d/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 57,
+    "billboard": 47
+   }
+  },
+  {
+   "artist": "Rosalía",
+   "album": "El Mal Querer",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2c/55/e1/2c55e13f-15d8-1c7c-1826-c5fa55deaa8f/886447217139.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 58,
+    "billboard": 33,
+    "topradio": 2
+   }
+  },
+  {
+   "artist": "Sonic Youth",
+   "album": "Goo",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7e9e4f3f059bab95e602b805cfcb43df/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 59
+   }
+  },
+  {
+   "artist": "Joni Mitchell",
+   "album": "Hejira",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/68870660a874a8278cabf48cf38495ab/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 60,
+    "billboard": 48
+   }
+  },
+  {
+   "artist": "Beastie Boys",
+   "album": "Licensed to Ill",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aa589618a8503edacfa8e341b1ef485c/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 61,
+    "musicradar": 22
+   }
+  },
+  {
+   "artist": "My Bloody Valentine",
+   "album": "Loveless",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dc3f58b272e2c795c580c5690ec44243/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 62
+   }
+  },
+  {
+   "artist": "Janet Jackson",
+   "album": "The Velvet Rope",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a38dabee82941f07cbc90b8aaee01217/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 63
+   }
+  },
+  {
+   "artist": "Sonny Rollins",
+   "album": "Way Out West",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/db3e483790b811f1a79df5e0345fdbd6/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 64
+   }
+  },
+  {
+   "artist": "DJ Shadow",
+   "album": "Endtroducing.....",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fb1d7bedd053f8269b6f0bc8c4e9a4b2/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 65
+   }
+  },
+  {
+   "artist": "Marvin Gaye",
+   "album": "Here, My Dear",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c22b1f2e48e59b249acd49efa9e375ce/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 66
+   }
+  },
+  {
+   "artist": "Lorde",
+   "album": "Melodrama",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0c424dbe627530cd06a6fd408baba3f3/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 67
+   }
+  },
+  {
+   "artist": "Van Halen",
+   "album": "1984",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0649448bcdeeeb48c25edc0e83653711/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 68
+   }
+  },
+  {
+   "artist": "R.E.M.",
+   "album": "Murmur",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ccba5b2f1b7fe35197e0b3e5596a1616/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 69
+   }
+  },
+  {
+   "artist": "FKA Twigs",
+   "album": "LP1",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c600c9333fec238b7ac9ee691817f7cc/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 71,
+    "billboard": 52
+   }
+  },
+  {
+   "artist": "Billie Eilish",
+   "album": "When We All Fall Asleep, Where Do We Go?",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1a/37/d1/1a37d1b1-8508-54f2-f541-bf4e437dda76/19UMGIM05028.rgb.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 72,
+    "udiscover": 94
+   }
+  },
+  {
+   "artist": "Willie Nelson",
+   "album": "Red Headed Stranger",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2ac345fd672c4b2de90fe3176e49ce30/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 73
+   }
+  },
+  {
+   "artist": "Blur",
+   "album": "Parklife",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8a/71/66/8a71664b-3baa-537b-e008-b32d86da27bc/5099997227755.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 74,
+    "musicradar": 43
+   }
+  },
+  {
+   "artist": "Radiohead",
+   "album": "Kid A",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/bd/8e/13/bd8e1358-b367-a689-cb84-cebd0b067dc4/634904078263.png/600x600bb.jpg",
+   "in": {
+    "rollingstone": 75
+   }
+  },
+  {
+   "artist": "Tyler, the Creator",
+   "album": "IGOR",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/041ab5ceb6fb6ebf9512966835be9e1b/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 76,
+    "billboard": 88
+   }
+  },
+  {
+   "artist": "The Smiths",
+   "album": "The Queen Is Dead",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1a/e8/70/1ae870c3-b402-096b-c4c4-8022af5a2ed9/745099189662.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 77
+   }
+  },
+  {
+   "artist": "New York Dolls",
+   "album": "New York Dolls",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fe09fbb7e3db6108f5a453626d6d580d/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 78
+   }
+  },
+  {
+   "artist": "Lil Wayne",
+   "album": "Tha Carter III",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/88745de8073d0cebfd86ee856b39ab9e/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 79,
+    "musicradar": 41
+   }
+  },
+  {
+   "artist": "Weyes Blood",
+   "album": "Titanic Rising",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f2edcff8208b6c8aeb2dccff39209043/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 80
+   }
+  },
+  {
+   "artist": "King Crimson",
+   "album": "In the Court of the Crimson King",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/17b0fbba415a4da845de4543052cfc66/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 81,
+    "udiscover": 79,
+    "musicradar": 9
+   }
+  },
+  {
+   "artist": "Shakira",
+   "album": "¿Dónde Están los Ladrones?",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a62a4c9224f2869b22c5b56f6e0b91e0/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 82,
+    "topradio": 9
+   }
+  },
+  {
+   "artist": "Taylor Swift",
+   "album": "folklore",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/290abe93bdda84bb8b170f30a4998c4c/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 83
+   }
+  },
+  {
+   "artist": "Jay-Z",
+   "album": "The Blueprint",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/27a4b0d7294fb555d1d23d666f8fb8fe/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 84
+   }
+  },
+  {
+   "artist": "Minor Threat",
+   "album": "Minor Threat",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4a083e05c36e89e3983b69c93c2b910c/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 85
+   }
+  },
+  {
+   "artist": "Frank Ocean",
+   "album": "Blonde",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f798a866107715dd6dc1049e498ce21f/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 86
+   }
+  },
+  {
+   "artist": "Devo",
+   "album": "Q: Are We Not Men? A: We Are Devo!",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d3/00/31/d300318f-799f-3ceb-6cd6-84d2733df28f/mzi.ioatdyij.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 87
+   }
+  },
+  {
+   "artist": "Neil Young",
+   "album": "On the Beach",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5d460da7c0fc7363f20c20fee2779689/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 88
+   }
+  },
+  {
+   "artist": "Silkk the Shocker",
+   "album": "Charge It 2 Da Game",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0900d77380d7f8047610dd40932a9490/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 89
+   }
+  },
+  {
+   "artist": "Ani DiFranco",
+   "album": "Up Up Up Up Up Up",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e923c963fc6709b126306289937563d4/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 90
+   }
+  },
+  {
+   "artist": "Big Brother & The Holding Company",
+   "album": "Cheap Thrills",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8f8f0cafa0510fcacd74db6a6dbfb869/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 91,
+    "udiscover": 5
+   }
+  },
+  {
+   "artist": "Lauryn Hill",
+   "album": "The Miseducation of Lauryn Hill",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/09/6b/55/096b55c4-ee8f-23bd-df8f-0ca0821f3028/886446727189.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 92
+   }
+  },
+  {
+   "artist": "Slint",
+   "album": "Spiderland",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eda1db8a1e9ddd35691c9fa22f7c6a2e/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 93
+   }
+  },
+  {
+   "artist": "Slayer",
+   "album": "Reign in Blood",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b7abf0b8b7f35c4eaf11be5c11fb40fb/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 94,
+    "udiscover": 80
+   }
+  },
+  {
+   "artist": "Offset",
+   "album": "Set It Off",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e9838144d31d26a427f25a6894a3d473/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 95
+   }
+  },
+  {
+   "artist": "Phoebe Bridgers",
+   "album": "Punisher",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9eb3062eebc26c7a131ad6984f53137c/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 96
+   }
+  },
+  {
+   "artist": "Public Image Ltd",
+   "album": "Metal Box",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/01/81/10/018110c1-b7bd-6001-1f31-c1d7b8fe6361/00077778747352.jpg/600x600bb.jpg",
+   "in": {
+    "rollingstone": 97
+   }
+  },
+  {
+   "artist": "Lil Yachty",
+   "album": "Lil Boat",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b5ab53020c987eae2a3bcf4e7cc244b3/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 98
+   }
+  },
+  {
+   "artist": "Grateful Dead",
+   "album": "Europe 72",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e61f26bbf1ba9b396112fd985a58f4e4/500x500-000000-80-0-0.jpg",
+   "in": {
+    "rollingstone": 99
+   }
+  },
+  {
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e7e504911214f3ce512fecf78f42fbed/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 5
+   }
+  },
+  {
+   "artist": "Elvis Presley",
+   "album": "Elvis Presley",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8da05cbe5fece7dc8fd05a111b3b45c5/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 9,
+    "udiscover": 3,
+    "musicradar": 40
+   }
+  },
+  {
+   "artist": "N.W.A",
+   "album": "Straight Outta Compton",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2f1ec14d68a7a719526969cf8388e9c5/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 10
+   }
+  },
+  {
+   "artist": "Santana",
+   "album": "Abraxas",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a2e25782bf1639818d5204fa78b5a5a5/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 17,
+    "topradio": 6
+   }
+  },
+  {
+   "artist": "Bob Marley & The Wailers",
+   "album": "Rastaman Vibration",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c3c83ce4b1fa9700e44a78ab67c70ccf/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 22
+   }
+  },
+  {
+   "artist": "David Bowie",
+   "album": "Aladdin Sane",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c3353282382a26c00787ff239cba0eb8/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 25,
+    "musicradar": 30,
+    "canalcapital": 9
+   }
+  },
+  {
+   "artist": "Funkadelic",
+   "album": "One Nation Under a Groove",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b015b885f38e49a61152730a0d0724e3/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 26
+   }
+  },
+  {
+   "artist": "Iron Maiden",
+   "album": "Killers",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7d143fcc93b152f1a30a0888d34714bf/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 29
+   }
+  },
+  {
+   "artist": "Janis Joplin",
+   "album": "Pearl",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/65ce0da8dcdf252f362d0575ec9b6848/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 30
+   }
+  },
+  {
+   "artist": "Aretha Franklin",
+   "album": "I Never Loved a Man the Way I Love You",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9e9ba9115d0fb62879d1bb672ee67c07/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 32
+   }
+  },
+  {
+   "artist": "Blondie",
+   "album": "Parallel Lines",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/040aa7c539264730521db562c24bf414/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 34,
+    "udiscover": 43
+   }
+  },
+  {
+   "artist": "SOPHIE",
+   "album": "Oil of Every Pearl's Un-Insides",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9ab8a5aba57f9ae3e3e7ba92b2a9b1a1/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 35
+   }
+  },
+  {
+   "artist": "Kenny Rogers",
+   "album": "The Gambler",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/787a807cec76f363211117727ec519fc/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 37
+   }
+  },
+  {
+   "artist": "Marvin Gaye",
+   "album": "What's Going On",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/76/36/2d/76362d74-cb7a-8ef9-104e-cde1d858e9a9/20UMGIM95279.rgb.jpg/600x600bb.jpg",
+   "in": {
+    "billboard": 38
+   }
+  },
+  {
+   "artist": "Drake",
+   "album": "If You're Reading This It's Too Late",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1c1ca5ffababd01e1e7cc090cf296304/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 39
+   }
+  },
+  {
+   "artist": "Bad Bunny",
+   "album": "Un Verano Sin Ti",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9e/f2/88/9ef288ab-9ab5-630f-255f-26d609cd91f8/196292052268.jpg/600x600bb.jpg",
+   "in": {
+    "billboard": 40
+   }
+  },
+  {
+   "artist": "Kanye West",
+   "album": "My Beautiful Dark Twisted Fantasy",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/74/da/d174dacf-5782-dfe2-19f7-ce037dcd0237/00602527584935.rgb.jpg/600x600bb.jpg",
+   "in": {
+    "billboard": 41,
+    "musicradar": 34
+   }
+  },
+  {
+   "artist": "Metallica",
+   "album": "Master of Puppets",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/291e2af9295ca885b154eee75dfa0432/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 43
+   }
+  },
+  {
+   "artist": "Betty Davis",
+   "album": "They Say I'm Different",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8e455e4a23a3fc84f25957ea07682936/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 45
+   }
+  },
+  {
+   "artist": "Madonna",
+   "album": "True Blue",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/43a8e2b1b035391f58b0927cf1040bc4/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 49
+   }
+  },
+  {
+   "artist": "Taylor Swift",
+   "album": "1989",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/32/1d/8e/321d8e9e-d806-b545-fd30-5c7aef575abc/14UMGIM34829.rgb.jpg/600x600bb.jpg",
+   "in": {
+    "billboard": 50,
+    "udiscover": 41
+   }
+  },
+  {
+   "artist": "BTS",
+   "album": "Map of the Soul: 7 ~ The Journey",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07153f92f2922bb2d091c2f1c72871a7/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 51
+   }
+  },
+  {
+   "artist": "The White Stripes",
+   "album": "Elephant",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/07/25/09/0725098a-09f4-f240-e551-94384a590371/886448799009.jpg/600x600bb.jpg",
+   "in": {
+    "billboard": 53
+   }
+  },
+  {
+   "artist": "Rosanne Cash",
+   "album": "King's Record Shop",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8fe66758027640a7e5b15284a9da5219/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 54
+   }
+  },
+  {
+   "artist": "Japanese Breakfast",
+   "album": "Jubilee",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f0d5207d075adb652643a29ae8851e7b/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 55
+   }
+  },
+  {
+   "artist": "Megadeth",
+   "album": "Peace Sells… But Who's Buying?",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e069892d14bac0cac8380f9a2c0169ec/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 56
+   }
+  },
+  {
+   "artist": "Johnny Cash",
+   "album": "American IV: The Man Comes Around",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3ee70b0cf1729759dbe18934ea34c8c1/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 57
+   }
+  },
+  {
+   "artist": "Yoko Ono",
+   "album": "Season of Glass",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5862f8e436f0b7eb7355ca80623f2181/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 58
+   }
+  },
+  {
+   "artist": "f(x)",
+   "album": "Pink Tape",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a8102d3c84a77d6339676982e07617b6/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 60
+   }
+  },
+  {
+   "artist": "Beyoncé",
+   "album": "Beyoncé",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e9348d5c24bdabc41d13222827c2aee1/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 61
+   }
+  },
+  {
+   "artist": "No Doubt",
+   "album": "Tragic Kingdom",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ca98ac0c7e171921f712a68ff94eddc1/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 62
+   }
+  },
+  {
+   "artist": "Nicki Minaj",
+   "album": "The Pinkprint",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ebbcc26be4391b139475aed5ce6a6c3e/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 63
+   }
+  },
+  {
+   "artist": "Lady Gaga",
+   "album": "The Fame Monster",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c55760982e2423bc9381f75a25548c41/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 64
+   }
+  },
+  {
+   "artist": "T. Rex",
+   "album": "The Slider",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2ef9dfee20f0ef46576c01804da3b1a2/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 65
+   }
+  },
+  {
+   "artist": "Janet Jackson",
+   "album": "Rhythm Nation 1814",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7c41642fa921902c59678ba90be666b7/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 67
+   }
+  },
+  {
+   "artist": "Rihanna",
+   "album": "Anti",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/37c8008f5bf6b7368fa849a5d5e9b013/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 68
+   }
+  },
+  {
+   "artist": "Blink-182",
+   "album": "Enema of the State",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c25db71db5267c6919391c5f6d8b0d37/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 69
+   }
+  },
+  {
+   "artist": "Rodgers & Hart",
+   "album": "Smash Hits by Rodgers & Hart",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/22b1dcfe971ebe42fe35a64a104ac332/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 70
+   }
+  },
+  {
+   "artist": "Whitney Houston",
+   "album": "Whitney Houston",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e5712b346f0ca0f167da8ffd7588db3f/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 72
+   }
+  },
+  {
+   "artist": "Jay-Z",
+   "album": "The Black Album",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0e59c737cf636f442fe599ec5a7fc78d/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 73
+   }
+  },
+  {
+   "artist": "Elton John",
+   "album": "Goodbye Yellow Brick Road",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b34f389d15bcc5842d140c9c29e3bbd5/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 74
+   }
+  },
+  {
+   "artist": "Haruomi Hosono",
+   "album": "Philharmony",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f4fb7c846ed0e9d37cad7b8a1584ec26/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 76
+   }
+  },
+  {
+   "artist": "Loretta Lynn",
+   "album": "Van Lear Rose",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f8a0fe8c8ac5cb15f6258e2eed3e8af5/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 77
+   }
+  },
+  {
+   "artist": "Cardi B",
+   "album": "Invasion of Privacy",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9617334140532d2a13584042f38e67fa/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 78
+   }
+  },
+  {
+   "artist": "J. Cole",
+   "album": "2014 Forest Hills Drive",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f45c8916970597d390313833a9db0c61/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 79
+   }
+  },
+  {
+   "artist": "Chance the Rapper",
+   "album": "Acid Rap",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0658b937446ef3163708617ca1952c2c/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 80
+   }
+  },
+  {
+   "artist": "Mary J. Blige",
+   "album": "My Life",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0853b7f17d197aa9549ded621d4c826d/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 82
+   }
+  },
+  {
+   "artist": "Emmylou Harris",
+   "album": "Blue Kentucky Girl",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/00780b9be42ced5f2e552b7c7749b6b3/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 83
+   }
+  },
+  {
+   "artist": "Missy Elliott",
+   "album": "Under Construction",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3107645edd0465b8e6203c29736cd769/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 85
+   }
+  },
+  {
+   "artist": "RM",
+   "album": "Indigo",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/49d11811af79f0569bb765157d79b64b/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 86
+   }
+  },
+  {
+   "artist": "Billie Holiday",
+   "album": "Lady in Satin",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6a5caf682240c3bb3ceab9d865c18deb/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 87
+   }
+  },
+  {
+   "artist": "Lizzo",
+   "album": "Cuz I Love You",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/593cf4239df5504dced88a78f7e2e698/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 89
+   }
+  },
+  {
+   "artist": "Roberta Flack",
+   "album": "First Take",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/278c335550b46584ff545cd8bfaf64cd/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 91
+   }
+  },
+  {
+   "artist": "Fela Kuti",
+   "album": "No Agreement",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b61da3111daf1b6eec77c3b6a75597ae/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 92
+   }
+  },
+  {
+   "artist": "Gloria Estefan",
+   "album": "Mi Tierra",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1d4f49ad81af622473e76bcbb6b0a371/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 93
+   }
+  },
+  {
+   "artist": "Lil' Kim",
+   "album": "Hard Core",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1fdcadb96714560dc297686be5699291/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 94
+   }
+  },
+  {
+   "artist": "A$AP Rocky",
+   "album": "Long. Live. A$AP",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ca42a0630c1d60391ac44f3be6abcac0/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 95
+   }
+  },
+  {
+   "artist": "Kate Bush",
+   "album": "The Dreaming",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0b8d90db1bc8cc2d5e343100faaabc50/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 96
+   }
+  },
+  {
+   "artist": "Pistol Annies",
+   "album": "Interstate Gospel",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a7efd9a5c76e098a3f055d9a4222243f/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 97
+   }
+  },
+  {
+   "artist": "Ariana Grande",
+   "album": "Sweetener",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8a5d4fa5c1b97100bf128909d766f06f/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 98
+   }
+  },
+  {
+   "artist": "Aretha Franklin",
+   "album": "Young, Gifted and Black",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d41620b8ac1cd2c257db8c57d2ad360a/500x500-000000-80-0-0.jpg",
+   "in": {
+    "billboard": 100
+   }
+  },
+  {
+   "artist": "Beastie Boys",
+   "album": "Paul's Boutique",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4ae3582d658f93228eb5a42cba04ee64/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 1
+   }
+  },
+  {
+   "artist": "The Rolling Stones",
+   "album": "Let It Bleed",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/966fa939bd79e15d413abf0764f8a3b5/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 6,
+    "musicradar": 29
+   }
+  },
+  {
+   "artist": "Herb Alpert & The Tijuana Brass",
+   "album": "Whipped Cream & Other Delights",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/75d378356e4a161557d6d21124b9e892/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 8
+   }
+  },
+  {
+   "artist": "John Coltrane",
+   "album": "Blue Train",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/42888514a6c4258bec5487f9bfea7b44/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 9
+   }
+  },
+  {
+   "artist": "Talking Heads",
+   "album": "Little Creatures",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/68d64cc34bf5c7f99a7268b59221015a/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 10
+   }
+  },
+  {
+   "artist": "Frank Sinatra",
+   "album": "Come Fly With Me",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c0b9cad4c15bf4af8e6878743c256945/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 12
+   }
+  },
+  {
+   "artist": "Pixies",
+   "album": "Surfer Rosa",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/562e91cb88484ac64fbdd41ffcfe0324/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 14,
+    "musicradar": 19
+   }
+  },
+  {
+   "artist": "Bruce Springsteen",
+   "album": "Born to Run",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9d240cdc757dceab4428aa434b11ed23/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 16,
+    "musicradar": 15
+   }
+  },
+  {
+   "artist": "XTC",
+   "album": "Go 2",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e61fedba5fdee09e992d1d0e72bb9a77/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 17
+   }
+  },
+  {
+   "artist": "10cc",
+   "album": "How Dare You!",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4026b329e461e8a8a785dcbc73ec502b/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 18
+   }
+  },
+  {
+   "artist": "Santana",
+   "album": "Lotus",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b65083d63475a7f8b766bd92faadb617/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 19
+   }
+  },
+  {
+   "artist": "Cream",
+   "album": "Disraeli Gears",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cd4e963c5b53c7dbf3762ef9711af1f7/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 20
+   }
+  },
+  {
+   "artist": "Uriah Heep",
+   "album": "The Magician's Birthday",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b7d2fdb284bb0049347ed951dec9c0d6/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 21
+   }
+  },
+  {
+   "artist": "Jethro Tull",
+   "album": "Thick as a Brick",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/795e3a4cd9ee9cd97e68f73330231be6/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 24
+   }
+  },
+  {
+   "artist": "David Bowie",
+   "album": "The Next Day",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/180f5f2ec4269f0151a89e4b2bdfd39a/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 25
+   }
+  },
+  {
+   "artist": "Janelle Monáe",
+   "album": "Dirty Computer",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cc49bde7963ee33be2d027466700eb2e/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 27
+   }
+  },
+  {
+   "artist": "Kate Bush",
+   "album": "The Kick Inside",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b194a70e8338817a14066fd8014b1632/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 28
+   }
+  },
+  {
+   "artist": "David Bowie",
+   "album": "\"Heroes\"",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5fb91018679f65199308256be3c584ab/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 29
+   }
+  },
+  {
+   "artist": "The Louvin Brothers",
+   "album": "Satan is Real",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9ac238d1269dbed6e016a8dd7dcf5f09/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 30
+   }
+  },
+  {
+   "artist": "The Smashing Pumpkins",
+   "album": "Adore",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c32df801c3ad7ebeb68b81ed1f246edd/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 32
+   }
+  },
+  {
+   "artist": "Steely Dan",
+   "album": "Pretzel Logic",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ef6ce1e27e7a7ae2489bb8e9ff7b6f9c/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 33
+   }
+  },
+  {
+   "artist": "A Tribe Called Quest",
+   "album": "Midnight Marauders",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7edbc81197483e75798028a31078391f/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 35
+   }
+  },
+  {
+   "artist": "Oasis",
+   "album": "Definitely Maybe",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c2ba6e9c72949c33df02ce5fac4580f8/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 37
+   }
+  },
+  {
+   "artist": "PJ Harvey",
+   "album": "To Bring You My Love",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/41d7561d2483cc732e444485791576da/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 38
+   }
+  },
+  {
+   "artist": "The Rascals",
+   "album": "Once Upon a Dream",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a46a6604b8b9707c524a90eec6914c18/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 39
+   }
+  },
+  {
+   "artist": "Humble Pie",
+   "album": "Rock On",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5859891076203059e0cf5e169de8a4ed/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 40
+   }
+  },
+  {
+   "artist": "Utopia",
+   "album": "Swing to the Right",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d08fe809e73f86eb828db5eb47bf7438/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 42
+   }
+  },
+  {
+   "artist": "Chelsea Wolfe",
+   "album": "Hiss Spun",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/52635116f2295a67f31c4967ad06f987/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 44
+   }
+  },
+  {
+   "artist": "Hüsker Dü",
+   "album": "Warehouse: Songs and Stories",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7f61bfb7c133644e68a6c9082a333755/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 45
+   }
+  },
+  {
+   "artist": "Pink Floyd",
+   "album": "Animals",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ede2e11516199af680b415cd42d42c28/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 46,
+    "musicradar": 10
+   }
+  },
+  {
+   "artist": "The Dave Brubeck Quartet",
+   "album": "Time Out",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9637fd8850fbe280dfe958d0f82b7b12/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 48
+   }
+  },
+  {
+   "artist": "Ian Dury",
+   "album": "New Boots and Panties!!",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eddad8e769335e4de4e2473d73195c61/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 49
+   }
+  },
+  {
+   "artist": "Elton John",
+   "album": "Don't Shoot Me I'm Only the Piano Player",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9faa70be1a2e8d8d270fd1c913e715ce/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 50
+   }
+  },
+  {
+   "artist": "Dave Mason",
+   "album": "Alone Together",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f3dd4a398ffd4b14a7a192d57b8b2431/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 51
+   }
+  },
+  {
+   "artist": "Small Faces",
+   "album": "Ogden's Nut Gone Flake",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3858a94b11230b1cf43fc0adf652f30d/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 52
+   }
+  },
+  {
+   "artist": "Led Zeppelin",
+   "album": "Led Zeppelin II",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a035427bb18a7a99bb7f0e531e8598d8/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 53
+   }
+  },
+  {
+   "artist": "Thelonious Monk",
+   "album": "Underground",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/606350de2c0062f4a6a9d2ebd496249b/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 54
+   }
+  },
+  {
+   "artist": "10cc",
+   "album": "Ten Out Of 10",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a5ae4e943a65dea8517624dc862197f1/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 55
+   }
+  },
+  {
+   "artist": "Madonna",
+   "album": "Madonna",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c807810d6cf5a3894bad6fa91e6cc137/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 56
+   }
+  },
+  {
+   "artist": "The Mamas & The Papas",
+   "album": "If You Can Believe Your Eyes and Ears",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8f8ffc03272ad6f25abc7aeb9baf9b39/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 57
+   }
+  },
+  {
+   "artist": "Metallica",
+   "album": "…And Justice For All",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ce293de53f905a3ce444062ec5242d53/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 58
+   }
+  },
+  {
+   "artist": "Pink Floyd",
+   "album": "Ummagumma",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/782576b2b0b7bfa7a53f9a2ce0c036aa/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 59
+   }
+  },
+  {
+   "artist": "Family",
+   "album": "Fearless",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f81dd574d0dc4ec0514428278958da82/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 61
+   }
+  },
+  {
+   "artist": "Aerosmith",
+   "album": "Draw the Line",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9eb44da499324cce9474c4b0be07b21e/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 65
+   }
+  },
+  {
+   "artist": "Alice Cooper",
+   "album": "School's Out",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dc4ed42702c446012d724249c5901743/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 66
+   }
+  },
+  {
+   "artist": "Joe Jackson",
+   "album": "I'm the Man",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4a28d457a9693d99cc83bae7fbc748b7/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 68
+   }
+  },
+  {
+   "artist": "Marvin Gaye",
+   "album": "I Want You",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/13909703abefeea04e058a65f212c25a/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 69
+   }
+  },
+  {
+   "artist": "Rush",
+   "album": "Moving Pictures",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9ee330e0d51624845386572426b5ed80/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 71
+   }
+  },
+  {
+   "artist": "The Pogues",
+   "album": "Peace and Love",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/02182f2b90e333b0e460422404a1e9c0/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 72
+   }
+  },
+  {
+   "artist": "The Mothers of Invention",
+   "album": "We're Only In It for the Money",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6d1d3212eef8ad5e630c662cff3d26d2/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 73
+   }
+  },
+  {
+   "artist": "Talking Heads",
+   "album": "Speaking in Tongues",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/10516db7c1f01deaebaa5037e927b7f3/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 74
+   }
+  },
+  {
+   "artist": "Black Flag",
+   "album": "My War",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aad3c509d70fd2e142201a76976e6c3f/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 75
+   }
+  },
+  {
+   "artist": "Kanye West",
+   "album": "Yeezus",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5a56530f7906bd9786fa47bd0be421b3/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 77
+   }
+  },
+  {
+   "artist": "Moby Grape",
+   "album": "Wow",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6bb26ac7fc56594178afba56a20d96db/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 78
+   }
+  },
+  {
+   "artist": "James Brown",
+   "album": "Hell",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/024f44f9436107cca5f35ff9f9ec668e/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 81
+   }
+  },
+  {
+   "artist": "Cocteau Twins",
+   "album": "Heaven or Las Vegas",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/be62b1479e0baf17d8f9beca911ee8cd/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 82
+   }
+  },
+  {
+   "artist": "Quincy Jones",
+   "album": "The Dude",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e68f2af0c6e7fbfc9e60e7a61c8ec37/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 83
+   }
+  },
+  {
+   "artist": "Dr. Dre",
+   "album": "The Chronic",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/36cffacf94fdcc49921affe8a865f6f1/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 84
+   }
+  },
+  {
+   "artist": "The Go-Go's",
+   "album": "Beauty and the Beat",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/30caa76467f3a5fdaa5264cd455b64d8/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 85
+   }
+  },
+  {
+   "artist": "The Miracles",
+   "album": "Hi, We're The Miracles",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eaa14b2132dfd94023f5f3c323126e29/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 86
+   }
+  },
+  {
+   "artist": "Public Image Ltd",
+   "album": "The Flowers of Romance",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/d8/70/9a/mzi.gwxyymzn.jpg/600x600bb.jpg",
+   "in": {
+    "udiscover": 88
+   }
+  },
+  {
+   "artist": "The Rolling Stones",
+   "album": "Their Satanic Majesties Request",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/84b648e59b166c494bcfb8aaf9b697dd/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 89
+   }
+  },
+  {
+   "artist": "Courtney Love",
+   "album": "America's Sweetheart",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/276ef732313c266445d19c10a6b6c82f/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 90
+   }
+  },
+  {
+   "artist": "The Cars",
+   "album": "Candy-O",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a88f4cb85fd138e7a69966c60ab7be36/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 91
+   }
+  },
+  {
+   "artist": "Geto Boys",
+   "album": "We Can't Be Stopped",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4a860851eb323d5b91f3f7a7c6f80188/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 92
+   }
+  },
+  {
+   "artist": "Parliament",
+   "album": "Mothership Connection",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/df255a66bf63665d2e9569b5a29274f6/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 93
+   }
+  },
+  {
+   "artist": "Jefferson Airplane",
+   "album": "Long John Silver",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3347dc1c396596c0823772d09cf0d455/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 95
+   }
+  },
+  {
+   "artist": "Nick Lowe",
+   "album": "Jesus of Cool",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/33bb2db048a9e502740903177436a34c/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 96
+   }
+  },
+  {
+   "artist": "The Rolling Stones",
+   "album": "Beggars Banquet",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/007ca308040f3efeff845f2fb4e87a2a/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 98
+   }
+  },
+  {
+   "artist": "Bee Gees",
+   "album": "Odessa",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/af6ced215a8491ba3ce78c94648b6a37/500x500-000000-80-0-0.jpg",
+   "in": {
+    "udiscover": 99
+   }
+  },
+  {
+   "artist": "Flamin' Groovies",
+   "album": "Supersnazz",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/aa/27/82/aa2782bc-1deb-96f2-2611-0961f731eda3/886444361644.jpg/600x600bb.jpg",
+   "in": {
+    "udiscover": 100
+   }
+  },
+  {
+   "artist": "Rage Against The Machine",
+   "album": "Rage Against The Machine",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a3a5690b75d3b43e3b676d7e33ccb111/500x500-000000-80-0-0.jpg",
+   "in": {
+    "musicradar": 5
+   }
+  },
+  {
+   "artist": "Iron Maiden",
+   "album": "The Number Of The Beast",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7ed7d6130119c3a0afa60499ae8e9599/500x500-000000-80-0-0.jpg",
+   "in": {
+    "musicradar": 6
+   }
+  },
+  {
+   "artist": "Led Zeppelin",
+   "album": "Physical Graffiti",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ee0b542bf86263b564007f085e232376/500x500-000000-80-0-0.jpg",
+   "in": {
+    "musicradar": 12
+   }
+  },
+  {
+   "artist": "Aphex Twin",
+   "album": "Richard D James Album",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3aa42e96e2c621d7e4caf305812a6398/500x500-000000-80-0-0.jpg",
+   "in": {
+    "musicradar": 17
+   }
+  },
+  {
+   "artist": "Battles",
+   "album": "Mirrored",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/94ef6d5188fc7e135e7f739c30b0b50e/500x500-000000-80-0-0.jpg",
+   "in": {
+    "musicradar": 18
+   }
+  },
+  {
+   "artist": "Spiritualized",
+   "album": "Ladies And Gentlemen We Are Floating In Space",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2e9ffa8fbba953848c3b73b02cc3a1f6/500x500-000000-80-0-0.jpg",
+   "in": {
+    "musicradar": 20
+   }
+  },
+  {
+   "artist": "New Order",
+   "album": "Power, Corruption & Lies",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d2/3f/c8/d23fc8e7-3baa-eae3-7301-7a868d00ab09/825646053803.jpg/600x600bb.jpg",
+   "in": {
+    "musicradar": 21
+   }
+  },
+  {
+   "artist": "Sonic Youth",
+   "album": "Daydream Nation",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/72f81ca7d2e4d281468de1e417e3e671/500x500-000000-80-0-0.jpg",
+   "in": {
+    "musicradar": 23
+   }
+  },
+  {
+   "artist": "Led Zeppelin",
+   "album": "Houses Of The Holy",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/87df66f7805c5bd5fdf353def5c3425f/500x500-000000-80-0-0.jpg",
+   "in": {
+    "musicradar": 28
+   }
+  },
+  {
+   "artist": "The Beatles",
+   "album": "Revolver",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6e1e24a3e4311371abd2c888b1f0e13e/500x500-000000-80-0-0.jpg",
+   "in": {
+    "musicradar": 31
+   }
+  },
+  {
+   "artist": "The Beach Boys",
+   "album": "Pet Sounds",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ddfe7ab3d0a960099debb0bf56c70460/500x500-000000-80-0-0.jpg",
+   "in": {
+    "musicradar": 32
+   }
+  },
+  {
+   "artist": "The Beatles",
+   "album": "With The Beatles",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/43504743d2efb7092130f1e2340e1ffa/500x500-000000-80-0-0.jpg",
+   "in": {
+    "musicradar": 36
+   }
+  },
+  {
+   "artist": "Eagles",
+   "album": "Hotel California",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ef02459f8e72f33acef71617a97d3999/500x500-000000-80-0-0.jpg",
+   "in": {
+    "musicradar": 37
+   }
+  },
+  {
+   "artist": "The Beatles",
+   "album": "Rubber Soul",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/da80520440d5d29876b9df3e375793b5/500x500-000000-80-0-0.jpg",
+   "in": {
+    "musicradar": 38
+   }
+  },
+  {
+   "artist": "Lou Reed",
+   "album": "Transformer",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4abefbc7702fcdd12d5312961c0df70b/500x500-000000-80-0-0.jpg",
+   "in": {
+    "musicradar": 39
+   }
+  },
+  {
+   "artist": "The Strokes",
+   "album": "Is This It",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/700f0375d5ac8570f16a2c7eb128303f/500x500-000000-80-0-0.jpg",
+   "in": {
+    "musicradar": 42
+   }
+  },
+  {
+   "artist": "The Mothers of Invention",
+   "album": "Weasels Ripped My Flesh",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f1e253d92219da44c3aba133bde515a0/500x500-000000-80-0-0.jpg",
+   "in": {
+    "musicradar": 49
+   }
+  },
+  {
+   "artist": "Dire Straits",
+   "album": "Brothers In Arms",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07348a1ee308434ec12bd86a8eccadc6/500x500-000000-80-0-0.jpg",
+   "in": {
+    "musicradar": 50
+   }
+  },
+  {
+   "artist": "Camarón",
+   "album": "La Leyenda del Tiempo",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/77/b4/52/77b45294-b0f8-dbfd-436e-14d369861c50/00602537646227.rgb.jpg/600x600bb.jpg",
+   "in": {
+    "topradio": 1,
+    "ticketea": 1
+   }
+  },
+  {
+   "artist": "Soda Stereo",
+   "album": "Canción Animal",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/18/68/601868f7-68ba-9416-af42-b26b2f68035f/mzi.qyqtvoxs.jpg/600x600bb.jpg",
+   "in": {
+    "topradio": 3,
+    "bandaelastica": 3
+   }
+  },
+  {
+   "artist": "Café Tacvba",
+   "album": "Re",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2d/95/95/2d959591-9063-f01e-da83-b02d8d6a8651/s06.bsbqejds.jpg/600x600bb.jpg",
+   "in": {
+    "topradio": 4,
+    "canalcapital": 14
+   }
+  },
+  {
+   "artist": "Soda Stereo",
+   "album": "Doble Vida",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35d98d067adff09863835209a3e7a9d6/500x500-000000-80-0-0.jpg",
+   "in": {
+    "topradio": 5
+   }
+  },
+  {
+   "artist": "Héroes del Silencio",
+   "album": "Senderos de Traición",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1d/9a/a4/1d9aa490-f6cf-931b-35e3-43d65740402a/mzm.uubsfawd.jpg/600x600bb.jpg",
+   "in": {
+    "topradio": 7
+   }
+  },
+  {
+   "artist": "Mecano",
+   "album": "Descanso Dominical",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a2303f06e82a6ce43f0dcaff937d3ead/500x500-000000-80-0-0.jpg",
+   "in": {
+    "topradio": 8
+   }
+  },
+  {
+   "artist": "Rusos Blancos",
+   "album": "Museo del Romanticismo",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/668860f0f765f6a85136175c352327cd/500x500-000000-80-0-0.jpg",
+   "in": {
+    "ticketea": 2
+   }
+  },
+  {
+   "artist": "M Clan",
+   "album": "Delta",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/390d70a5435fcbcd5bcde46fac473055/500x500-000000-80-0-0.jpg",
+   "in": {
+    "ticketea": 3
+   }
+  },
+  {
+   "artist": "Jarabe de Palo",
+   "album": "De Vuelta y Vuelta",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/08cc828a732e9e727b022fc1da8a143f/500x500-000000-80-0-0.jpg",
+   "in": {
+    "ticketea": 4
+   }
+  },
+  {
+   "artist": "Bunbury",
+   "album": "Hellville de Luxe",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/55c2e96115b9c8fd840351d6cd020603/500x500-000000-80-0-0.jpg",
+   "in": {
+    "ticketea": 5
+   }
+  },
+  {
+   "artist": "Kase.O",
+   "album": "El Círculo",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/57457ab7951333a439191bccea6e00ca/500x500-000000-80-0-0.jpg",
+   "in": {
+    "ticketea": 6
+   }
+  },
+  {
+   "artist": "Triángulo de Amor Bizarro",
+   "album": "Salve Discordia",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/83f647785a3e562454b4b12ff46a2aef/500x500-000000-80-0-0.jpg",
+   "in": {
+    "ticketea": 7
+   }
+  },
+  {
+   "artist": "Zahara",
+   "album": "Santa",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/828d876924d8bbddcb9b9d29224a2cc3/500x500-000000-80-0-0.jpg",
+   "in": {
+    "ticketea": 8
+   }
+  },
+  {
+   "artist": "Los Planetas",
+   "album": "Una Semana en el Motor de un Autobús",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/e8/ae/99/mzi.xhenrfvl.jpg/600x600bb.jpg",
+   "in": {
+    "ticketea": 9
+   }
+  },
+  {
+   "artist": "Triana",
+   "album": "Un Encuentro",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4714d281b885c892c8bf90a37b3e875a/500x500-000000-80-0-0.jpg",
+   "in": {
+    "ticketea": 10
+   }
+  },
+  {
+   "artist": "Extremoduro",
+   "album": "Para Todos los Públicos",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/248441bc91ae5c66a76a45eedfa11ba2/500x500-000000-80-0-0.jpg",
+   "in": {
+    "ticketea": 11
+   }
+  },
+  {
+   "artist": "Nacha Pop",
+   "album": "Buena Disposición",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2d1bf26e773a46b188637ede44c2cd46/500x500-000000-80-0-0.jpg",
+   "in": {
+    "viniland": 1
+   }
+  },
+  {
+   "artist": "La Mode",
+   "album": "El Eterno Femenino",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5cb3fdcce101cf68cd07a5144abd7a4d/500x500-000000-80-0-0.jpg",
+   "in": {
+    "viniland": 2
+   }
+  },
+  {
+   "artist": "Leño",
+   "album": "Corre, Corre",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0661e74e08928d6cbcc6820dfbf2ddd2/500x500-000000-80-0-0.jpg",
+   "in": {
+    "viniland": 3
+   }
+  },
+  {
+   "artist": "Radio Futura",
+   "album": "La Canción de Juan Perro",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0e7f3631459295245fa97c9fcc6bf440/500x500-000000-80-0-0.jpg",
+   "in": {
+    "viniland": 4,
+    "bandaelastica": 1
+   }
+  },
+  {
+   "artist": "Los Planetas",
+   "album": "Super 8",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f24d4521f529c6eaf068cf7a52b419fb/500x500-000000-80-0-0.jpg",
+   "in": {
+    "viniland": 5
+   }
+  },
+  {
+   "artist": "Los Tres",
+   "album": "La Espada & la Pared",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2c36829f27e78c37d81e12d7b04b9a02/500x500-000000-80-0-0.jpg",
+   "in": {
+    "bandaelastica": 4
+   }
+  },
+  {
+   "artist": "Héroes del Silencio",
+   "album": "El Espíritu del Vino",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/622956cf29aba96adcfee392ebfcfd97/500x500-000000-80-0-0.jpg",
+   "in": {
+    "bandaelastica": 5
+   }
+  },
+  {
+   "artist": "Charly García",
+   "album": "Clics Modernos",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/37ad6b28e5958ed75655a7f021b84423/500x500-000000-80-0-0.jpg",
+   "in": {
+    "bandaelastica": 6
+   }
+  },
+  {
+   "artist": "Virus",
+   "album": "Locura",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6ea0540343dcd4a2b05b5a8acb70c087/500x500-000000-80-0-0.jpg",
+   "in": {
+    "bandaelastica": 7
+   }
+  },
+  {
+   "artist": "Soda Stereo",
+   "album": "Signos",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/47a9d03f57db35e7e53da8b9dc80420d/500x500-000000-80-0-0.jpg",
+   "in": {
+    "canalcapital": 6
+   }
+  },
+  {
+   "artist": "Caetano Veloso",
+   "album": "Tropicália ou Panis et Circencis",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/63d660d9ac51e163091f381435767a80/500x500-000000-80-0-0.jpg",
+   "in": {
+    "canalcapital": 7
+   }
+  },
+  {
+   "artist": "Juan Gabriel",
+   "album": "Recuerdos, Vol. II",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/19732c3e8d862670684f3c3bc24218c3/500x500-000000-80-0-0.jpg",
+   "in": {
+    "canalcapital": 11
+   }
+  },
+  {
+   "artist": "Fania All-Stars",
+   "album": "Live at Yankee Stadium",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/994f33ae88bc635faf04c36fa33d8f98/500x500-000000-80-0-0.jpg",
+   "in": {
+    "canalcapital": 12
+   }
+  },
+  {
+   "artist": "Aterciopelados",
+   "album": "El Dorado",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4c8cfe2885891cc454b57fc37adc6bdd/500x500-000000-80-0-0.jpg",
+   "in": {
+    "canalcapital": 15
+   }
+  }
+ ]
+}

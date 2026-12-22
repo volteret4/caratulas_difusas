@@ -82,6 +82,7 @@ h2,.screen p,.result{text-wrap:balance}
 .big{font-size:3rem;font-weight:800;color:var(--accent);font-variant-numeric:tabular-nums;margin:8px 0}
 .modes,.seg{display:inline-flex;flex-wrap:wrap;background:var(--bg);border-radius:999px;padding:4px;gap:4px}
 .modes{margin:16px 0 4px}
+@media (max-width:520px){.modes{display:flex;flex-direction:column;border-radius:20px}}
 .mode,.seg button{background:none;border:0;color:var(--muted);font:inherit;padding:8px 16px;border-radius:999px;cursor:pointer}
 .seg button{padding:6px 12px;font-size:.88rem}
 .mode.active,.seg button.active{background:var(--panel2);color:var(--text);font-weight:600}
@@ -89,6 +90,9 @@ h2,.screen p,.result{text-wrap:balance}
 .lf label,.set label,.set .lbl{display:grid;gap:4px;font-size:.85rem;color:var(--muted)}
 .lf input,.lf select{background:var(--bg);color:var(--text);border:2px solid var(--panel2);border-radius:10px;padding:10px 12px;font:inherit;width:100%}
 .lf input:focus,.lf select:focus{outline:none;border-color:var(--accent)}
+.screen .credit{margin:0;font-size:.82rem;color:var(--muted);text-align:center}
+.credit a{color:inherit}
+.result small{display:block;margin-top:4px;color:var(--muted);font-weight:400;font-size:.85rem}
 .err{color:var(--bad)!important;min-height:1.2em}
 details.settings{margin:16px auto 0;max-width:420px;text-align:left;background:var(--bg);border-radius:12px;padding:4px 14px}
 details.settings summary{cursor:pointer;padding:10px 0;color:var(--text);font-weight:600;list-style:none}
@@ -156,8 +160,13 @@ footer a{color:var(--muted)}
     <p>Teclas <b>1–4</b> para responder, <b>Enter</b> para seguir.</p>
     <div class="modes">
       <button class="mode active" data-mode="classic">Discos clásicos</button>
+      <button class="mode" data-mode="iconic">Portadas icónicas</button>
       <button class="mode" data-mode="lastfm">Mi ListenBrainz</button>
     </div>
+    <form id="icForm" class="lf hidden" onsubmit="return false">
+      <label>Elegidas por<select id="icList"></select></label>
+      <p id="icCredit" class="credit"></p>
+    </form>
     <form id="lfForm" class="lf hidden" onsubmit="return false">
       <label>Usuario de ListenBrainz<input id="lfUser" name="username" placeholder="tu_usuario" autocapitalize="off" spellcheck="false"></label>
       <label>Periodo
@@ -236,7 +245,7 @@ footer a{color:var(--muted)}
   </section>
 </main>
 
-<footer>Portadas vía Cover Art Archive e iTunes Search API · escuchas de ListenBrainz · <a href="https://github.com/volteret4/caratulas_difusas">código</a></footer>
+<footer>Portadas vía Cover Art Archive, iTunes y Deezer · escuchas de ListenBrainz · listas de portadas de las webs citadas · <a href="https://github.com/volteret4/caratulas_difusas">código</a></footer>
 
 <script>
 const MAX_POINTS = 1000, MIN_POINTS = 100;
@@ -256,6 +265,7 @@ let S = { ...DEFAULTS };
 try { Object.assign(S, JSON.parse(store.get("cd_settings") || "{}")); } catch {}
 
 let albums = [], pool = [], queue = [], round = 0, score = 0, played = [];
+let iconic = null; // iconic.json: { sites, albums }, se carga al entrar en el modo
 let mode = "classic", lfLabel = "", bestKey = "cd_best";
 let current = null, startTime = 0, raf = 0, answered = true, clockLeft = 0, multiplier = 1;
 
@@ -283,8 +293,9 @@ bindSeg("effectSeg", "effect"); bindSeg("gameSeg", "game");
 bindRange("sIntensity", "intensity"); bindRange("sRoundTime", "roundTime"); bindRange("sRounds", "rounds");
 bindRange("sTotal", "total"); bindRange("sPenalty", "penalty"); bindRange("sWeight", "weight");
 
-function recordKey(){ return `cd_best_${mode === "lastfm" ? "lf_" + lfLabel : "classic"}_${S.game}`; }
+function recordKey(){ return `cd_best_${mode === "lastfm" ? "lf_" + lfLabel : mode === "iconic" ? "ic_" + $("icList").value : "classic"}_${S.game}`; }
 function showBest(){
+  if (mode === "iconic" && !iconic) { $("best").textContent = ""; return; }
   if (mode === "lastfm" && !lfLabel) { $("best").textContent = ""; return; }
   const b = store.get(recordKey()); $("best").textContent = b !== null ? `Tu récord en este modo: ${fmtNum(+b)} puntos` : "";
 }
@@ -293,7 +304,9 @@ function setMode(m){
   mode = m;
   document.querySelectorAll(".mode").forEach(b => b.classList.toggle("active", b.dataset.mode === m));
   $("lfForm").classList.toggle("hidden", m !== "lastfm");
+  $("icForm").classList.toggle("hidden", m !== "iconic");
   $("err").textContent = "";
+  if (m === "iconic") loadIconic().catch(() => { if (mode === "iconic") $("err").textContent = "No se pudieron cargar las listas"; });
   if (m === "lastfm") { lfLabel = ($("lfUser").value.trim().toLowerCase() && `${$("lfUser").value.trim().toLowerCase()}_${$("lfPeriod").value}`); $("lfUser").focus(); }
   syncSettings();
 }
@@ -374,10 +387,45 @@ async function init(){
   const u = q.get("user") || store.get("cd_lfuser");
   if (u) $("lfUser").value = u;
   if (q.get("period") && [...$("lfPeriod").options].some(o => o.value === q.get("period"))) $("lfPeriod").value = q.get("period");
-  setMode(q.get("user") ? "lastfm" : "classic");
+  wantedList = q.get("iconic");
+  setMode(wantedList !== null ? "iconic" : q.get("user") ? "lastfm" : "classic");
   show("start");
 }
 $("lfUser").oninput = $("lfPeriod").onchange = () => { if (mode === "lastfm") { const u = $("lfUser").value.trim().toLowerCase(); lfLabel = u && `${u}_${$("lfPeriod").value}`; showBest(); } };
+
+/* Portadas icónicas: listas de «mejores portadas» de varias webs (tools/iconic.txt) */
+let iconicLoad = null, wantedList = null;
+function loadIconic(){
+  return iconicLoad ||= (async () => {
+    const r = await fetch("iconic.json");
+    if (!r.ok) throw new Error(`iconic.json: ${r.status}`);
+    const data = await r.json(), sel = $("icList");
+    const add = (value, name) => sel.add(new Option(`${name} (${iconicPool(value, data).length})`, value));
+    add("all", "Todas las webs mezcladas");
+    data.sites.filter(s => !s.lang).forEach(s => add(s.id, s.name));
+    add("es", "Webs en español");
+    const want = wantedList || store.get("cd_iclist");
+    if ([...sel.options].some(o => o.value === want)) sel.value = want;
+    iconic = data;
+    iconicChanged();
+  })().catch(e => { iconicLoad = null; $("icList").innerHTML = ""; throw e; });
+}
+const iconicSites = (list, data = iconic) => data.sites.filter(s => list === "all" || s.id === list || s.lang === list);
+function iconicPool(list, data = iconic){
+  const ids = iconicSites(list, data).map(s => s.id);
+  return data.albums.filter(a => ids.some(id => id in a.in));
+}
+function iconicChanged(){
+  const box = $("icCredit"); box.textContent = "Fuente: ";
+  iconicSites($("icList").value).forEach((s, i) => {
+    const a = document.createElement("a"); a.href = s.url; a.target = "_blank"; a.rel = "noopener"; a.textContent = s.name;
+    box.append(i ? " · " : "", a);
+  });
+  showBest();
+}
+$("icList").onchange = () => { store.set("cd_iclist", $("icList").value); iconicChanged(); };
+// «Rolling Stone nº 1 · Billboard nº 19 · Top Radio»
+const iconicWhere = a => iconic.sites.filter(s => s.id in a.in).map(s => s.ranked ? `${s.name} nº ${a.in[s.id]}` : s.name).join(" · ");
 
 async function itunesCover(artist, album){
   try {
@@ -452,7 +500,14 @@ function stopBg(){ bgOn = false; clearTimeout(bgTimer); }
 
 async function startClicked(){
   $("err").textContent = "";
-  if (mode === "classic") { pool = albums; return startGame(); }
+  if (mode === "classic") { pool = albums; window.history.replaceState(null, "", location.pathname); return startGame(); }
+  if (mode === "iconic") {
+    try { await loadIconic(); } catch { $("err").textContent = "No se pudieron cargar las listas"; return; }
+    if (mode !== "iconic") return;
+    pool = iconicPool($("icList").value);
+    window.history.replaceState(null, "", `?iconic=${$("icList").value}`);
+    return startGame();
+  }
   const user = $("lfUser").value.trim(), period = $("lfPeriod").value;
   if (!user) { $("err").textContent = "Escribe un usuario de ListenBrainz"; $("lfUser").focus(); return; }
   const btn = $("startBtn"); btn.disabled = true; btn.textContent = "Cargando discos…";
@@ -504,8 +559,8 @@ function loadImage(src){
   }
   return imgCache.get(src);
 }
-// versión pequeña, que llega antes: Cover Art Archive (500 → 250) e iTunes (600 → 300)
-const smallOf = url => url.replace(/-500\.jpg$/, "-250.jpg").replace("600x600bb", "300x300bb");
+// versión pequeña, que llega antes: Cover Art Archive y Deezer (500 → 250) e iTunes (600 → 300)
+const smallOf = url => url.replace(/-500\.jpg$/, "-250.jpg").replace("600x600bb", "300x300bb").replace("/500x500-", "/250x250-");
 const delay = ms => new Promise(r => setTimeout(r, ms));
 function prefetchAhead(n = 3){
   if (queue.length < n) queue.push(...shuffle(pool.filter(a => a !== current && !queue.includes(a))));
@@ -620,6 +675,7 @@ function answer(btn, album){
   r.className = "result " + (ok ? "ok" : "bad");
   const pen = S.penalty ? ` (−${S.penalty})` : "";
   r.textContent = ok ? `¡Correcto! +${fmtNum(pts)}` : `${album ? "No." : "¡Se acabó el tiempo!"} Era «${current.album}» de ${current.artist}${pen}`;
+  if (current.in) { const w = document.createElement("small"); w.textContent = iconicWhere(current); r.append(w); }
   const last = (S.game === "rounds" && round >= S.rounds) || (S.game === "clock" && clockLeft <= 0);
   const nb = $("nextBtn");
   nb.textContent = last ? "Ver resultado" : "Siguiente";
@@ -649,6 +705,7 @@ function endGame(){
     if (h.album.plays !== undefined) {
       row.querySelector(".plays").textContent = ` · ${fmtNum(h.album.plays)} scrobbles${h.mult !== 1 ? ` ×${h.mult.toFixed(2)}` : ""}`;
     }
+    if (h.album.in) row.querySelector(".plays").textContent = ` · ${iconicWhere(h.album)}`;
     s.appendChild(row);
   });
 }

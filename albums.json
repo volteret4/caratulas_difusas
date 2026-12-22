@@ -7,12 +7,12 @@
  {
   "artist": "Nirvana",
   "album": "Nevermind",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/46/24/33/462433f9-ee74-2d60-4538-859826a7bed7/00720642472729.rgb.jpg/600x600bb.jpg"
+  "cover": "https://cdn-images.dzcdn.net/images/cover/f0282817b697279e56df13909962a54a/500x500-000000-80-0-0.jpg"
  },
  {
   "artist": "Pink Floyd",
   "album": "The Dark Side of the Moon",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/17/ec/3e17ec6d-f980-c64f-19e0-a6fd8bbf0c10/886445635850.jpg/600x600bb.jpg"
+  "cover": "https://cdn-images.dzcdn.net/images/cover/e635a8510c1a74bc089b3566ebbb9cb8/500x500-000000-80-0-0.jpg"
  },
  {
   "artist": "The Beatles",
@@ -47,7 +47,7 @@
  {
   "artist": "The Clash",
   "album": "London Calling",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/93/cb/20/93cb201b-154b-7b74-a10b-48fbef9b3281/888880348937.jpg/600x600bb.jpg"
+  "cover": "https://cdn-images.dzcdn.net/images/cover/1dbb7d7bee08ed2b18deabffd675bd36/500x500-000000-80-0-0.jpg"
  },
  {
   "artist": "Prince",
@@ -92,7 +92,7 @@
  {
   "artist": "Beyoncé",
   "album": "Lemonade",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/aa/20/73/aa207387-444f-b04d-9b7e-7ea6c687c15e/886447863329.jpg/600x600bb.jpg"
+  "cover": "https://cdn-images.dzcdn.net/images/cover/bb119e6869e38e386abf276eef6fe1c2/500x500-000000-80-0-0.jpg"
  },
  {
   "artist": "Arctic Monkeys",
@@ -102,7 +102,7 @@
  {
   "artist": "The Strokes",
   "album": "Is This It",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9c/ae/7a/9cae7a72-29ed-08aa-1b42-913776bbb6ec/886443855571.jpg/600x600bb.jpg"
+  "cover": "https://cdn-images.dzcdn.net/images/cover/700f0375d5ac8570f16a2c7eb128303f/500x500-000000-80-0-0.jpg"
  },
  {
   "artist": "Queen",
@@ -117,7 +117,7 @@
  {
   "artist": "David Bowie",
   "album": "Blackstar",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/29/ef/55/29ef556e-ef70-9c6a-a36f-07eab04d453d/825646286102.jpg/600x600bb.jpg"
+  "cover": "https://cdn-images.dzcdn.net/images/cover/e7f5c20601c7c30cd34968ab44e6f55c/500x500-000000-80-0-0.jpg"
  },
  {
   "artist": "Led Zeppelin",
@@ -137,7 +137,7 @@
  {
   "artist": "Guns N' Roses",
   "album": "Appetite for Destruction",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/56/c9/17/56c91781-7185-1339-105a-3276329d81e8/0857380003974.png/600x600bb.jpg"
+  "cover": "https://cdn-images.dzcdn.net/images/cover/75c0f08e23dca1c8e25b298ee67a41d1/500x500-000000-80-0-0.jpg"
  },
  {
   "artist": "U2",
@@ -157,7 +157,7 @@
  {
   "artist": "The Cure",
   "album": "Disintegration",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/ce/8b/65/ce8b65d5-9a2d-12aa-692c-bd9cba493e24/19UMGIM71891.rgb.jpg/600x600bb.jpg"
+  "cover": "https://cdn-images.dzcdn.net/images/cover/1b27b53659ff4c90f5e9bdf856d1eff6/500x500-000000-80-0-0.jpg"
  },
  {
   "artist": "The Smiths",
@@ -182,7 +182,7 @@
  {
   "artist": "Björk",
   "album": "Homogenic",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/12/38/d0/1238d076-0a43-5758-1876-5ab6d256d648/5016958995157.png/600x600bb.jpg"
+  "cover": "https://cdn-images.dzcdn.net/images/cover/767ed9448afc5f293cd951da92ae5b3d/500x500-000000-80-0-0.jpg"
  },
  {
   "artist": "Bob Marley & The Wailers",
@@ -207,7 +207,7 @@
  {
   "artist": "Frank Ocean",
   "album": "Blonde",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/42/62/50/426250f9-7e39-f907-687c-442caa436636/dj.nhptxziz.jpg/600x600bb.jpg"
+  "cover": "https://cdn-images.dzcdn.net/images/cover/f798a866107715dd6dc1049e498ce21f/500x500-000000-80-0-0.jpg"
  },
  {
   "artist": "Tame Impala",
@@ -215,19 +215,24 @@
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/64/48/5c/64485cc9-968c-68cc-764e-9a7c71733def/00602567155454.rgb.jpg/600x600bb.jpg"
  },
  {
+  "artist": "Gorillaz",
+  "album": "Demon Days",
+  "cover": "https://cdn-images.dzcdn.net/images/cover/3dc29a565149240729afc08e1f251b46/500x500-000000-80-0-0.jpg"
+ },
+ {
   "artist": "Red Hot Chili Peppers",
   "album": "Californication",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/de/9d/37/de9d3730-3833-48f7-7184-76acae5954b0/00602547033123.rgb.jpg/600x600bb.jpg"
+  "cover": "https://cdn-images.dzcdn.net/images/cover/5e61e8290a4d1d64ca58920656c9602d/500x500-000000-80-0-0.jpg"
  },
  {
   "artist": "Pearl Jam",
   "album": "Ten",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/c9/e5/a1c9e516-ef85-4cd1-964f-243a8a502c3e/00602527611341.rgb.jpg/600x600bb.jpg"
+  "cover": "https://cdn-images.dzcdn.net/images/cover/00ee8c40862fb4e258fcbeaa17d7199e/500x500-000000-80-0-0.jpg"
  },
  {
   "artist": "The Rolling Stones",
   "album": "Sticky Fingers",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ee/54/72/ee5472e1-f057-99a0-dcb7-d5fcece6940d/00670211033212.rgb.jpg/600x600bb.jpg"
+  "cover": "https://cdn-images.dzcdn.net/images/cover/cf61e42ee4036325e8d151489e6f38f7/500x500-000000-80-0-0.jpg"
  },
  {
   "artist": "Bob Dylan",
@@ -287,12 +292,17 @@
  {
   "artist": "Rosalía",
   "album": "Motomami",
-  "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2c/55/e1/2c55e13f-15d8-1c7c-1826-c5fa55deaa8f/886447217139.jpg/600x600bb.jpg"
+  "cover": "https://cdn-images.dzcdn.net/images/cover/c9f9dbb45882f60cdcd4d66953aeaed7/500x500-000000-80-0-0.jpg"
  },
  {
   "artist": "Bad Bunny",
   "album": "Un Verano Sin Ti",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9e/f2/88/9ef288ab-9ab5-630f-255f-26d609cd91f8/196292052268.jpg/600x600bb.jpg"
+ },
+ {
+  "artist": "Bad Bunny",
+  "album": "YHLQMDLG",
+  "cover": "https://cdn-images.dzcdn.net/images/cover/0a6f32569d4785c5ef82f581086f4302/500x500-000000-80-0-0.jpg"
  },
  {
   "artist": "Héroes del Silencio",
@@ -345,6 +355,11 @@
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/36/e0/2e36e077-493c-9108-fff5-1d8614cf42de/886443848269.jpg/600x600bb.jpg"
  },
  {
+  "artist": "C. Tangana",
+  "album": "El Madrileño",
+  "cover": "https://cdn-images.dzcdn.net/images/cover/d1833fd04e46b042583fb0b67ca66013/500x500-000000-80-0-0.jpg"
+ },
+ {
   "artist": "Joaquín Sabina",
   "album": "19 Días y 500 Noches",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/7c/9f/867c9f08-5807-4625-9e73-1e4c84f37fa0/886443202962.jpg/600x600bb.jpg"
@@ -395,6 +410,11 @@
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/87/5f/5b/mzi.zzquknhm.jpg/600x600bb.jpg"
  },
  {
+  "artist": "Sade",
+  "album": "Diamond Life",
+  "cover": "https://cdn-images.dzcdn.net/images/cover/45443734d0de7e2f8ee2933992a14899/500x500-000000-80-0-0.jpg"
+ },
+ {
   "artist": "Stevie Wonder",
   "album": "Songs in the Key of Life",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/eb/1f/12/eb1f12ec-474c-63aa-43af-09282f423b9d/00602537004737.rgb.jpg/600x600bb.jpg"
@@ -403,6 +423,11 @@
   "artist": "Miles Davis",
   "album": "Kind of Blue",
   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/7f/9f/d6/mzi.vtnaewef.jpg/600x600bb.jpg"
+ },
+ {
+  "artist": "Nina Simone",
+  "album": "Pastel Blues",
+  "cover": "https://cdn-images.dzcdn.net/images/cover/61090513a8b756be9d25bd2d1bbab432/500x500-000000-80-0-0.jpg"
  },
  {
   "artist": "Dua Lipa",
