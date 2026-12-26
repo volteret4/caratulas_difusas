@@ -1,0 +1,420 @@
+# Portadas icónicas según distintas webs. Una sección por web, en el orden de su lista:
+#   [id] Nombre | URL | ranking (lista numerada: el orden es el puesto) o lista (sin puestos) [| es]
+#   Artista | Álbum [| URL de la portada, si la búsqueda no da con la original,
+#                     o «caa» para buscarla solo en Cover Art Archive]
+# Un mismo disco se escribe igual en todas las secciones. Regenerar iconic.json: python3 tools/build_iconic.py
+
+[rollingstone] Rolling Stone | https://www.rollingstone.com/music/music-lists/best-album-covers-1235035232/ | ranking
+Joy Division | Unknown Pleasures
+The Beatles | Abbey Road
+Sly & The Family Stone | There's a Riot Goin' On
+Pink Floyd | The Dark Side of the Moon
+The Notorious B.I.G. | Ready to Die
+Patti Smith | Horses
+Funkadelic | Maggot Brain
+The Clash | London Calling
+Cyndi Lauper | She's So Unusual
+Nirvana | Nevermind
+The Velvet Underground | The Velvet Underground & Nico
+Kendrick Lamar | To Pimp a Butterfly
+Hole | Live Through This
+The Beatles | Sgt. Pepper's Lonely Hearts Club Band
+Beyoncé | Lemonade
+Nas | Illmatic
+Carole King | Tapestry
+The Who | Who's Next
+Outkast | Stankonia
+Black Sabbath | Black Sabbath
+Bad Bunny | YHLQMDLG
+Ramones | Ramones
+The Beatles | The Beatles (The White Album)
+Ol' Dirty Bastard | Return to the 36 Chambers: The Dirty Version
+Fleetwood Mac | Rumours
+SZA | SOS
+Prince | Dirty Mind
+The Rolling Stones | Sticky Fingers
+Sex Pistols | Never Mind the Bollocks, Here's the Sex Pistols
+Madvillain | Madvillainy
+David Bowie | The Rise and Fall of Ziggy Stardust and the Spiders from Mars
+Yes | Relayer | https://is1-ssl.mzstatic.com/image/thumb/Music32/v4/f3/58/f8/f358f81c-7ad8-3f17-e088-6cada3cc6841/mzm.iihpxdby.jpg/600x600bb.jpg
+Elvis Presley | 50,000,000 Elvis Fans Can't Be Wrong | https://cdn-images.dzcdn.net/images/cover/24de00adefc1b94746ef3aca5c514bd4/500x500-000000-80-0-0.jpg
+Talking Heads | Remain in Light
+Bob Marley & The Wailers | Catch a Fire | https://cdn-images.dzcdn.net/images/cover/f10f1058ef12ae8f0e24b5adc3850816/500x500-000000-80-0-0.jpg
+Public Enemy | Fear of a Black Planet
+Bob Dylan | The Freewheelin' Bob Dylan
+KISS | Alive!
+Led Zeppelin | Led Zeppelin IV
+Duran Duran | Rio
+Miles Davis | Bitches Brew
+Bruce Springsteen | Born in the U.S.A.
+Young Thug | Jeffery
+Liz Phair | Exile in Guyville
+The Roots | Things Fall Apart
+The Rolling Stones | Some Girls
+Roxy Music | For Your Pleasure
+Eric B. & Rakim | Paid in Full
+Calle 13 | Calle 13
+Pet Shop Boys | Actually
+David Bowie | Diamond Dogs
+Sleater-Kinney | The Hot Rock
+Judas Priest | British Steel
+Björk | Homogenic
+A Tribe Called Quest | The Low End Theory
+T. Rex | Electric Warrior
+Lana Del Rey | Norman Fucking Rockwell!
+Rosalía | El Mal Querer
+Sonic Youth | Goo
+Joni Mitchell | Hejira
+Beastie Boys | Licensed to Ill
+My Bloody Valentine | Loveless
+Janet Jackson | The Velvet Rope
+Sonny Rollins | Way Out West
+DJ Shadow | Endtroducing.....
+Marvin Gaye | Here, My Dear
+Lorde | Melodrama
+Van Halen | 1984
+R.E.M. | Murmur
+Grace Jones | Nightclubbing | caa
+FKA Twigs | LP1
+Billie Eilish | When We All Fall Asleep, Where Do We Go?
+Willie Nelson | Red Headed Stranger
+Blur | Parklife
+Radiohead | Kid A
+Tyler, the Creator | IGOR
+The Smiths | The Queen Is Dead
+New York Dolls | New York Dolls
+Lil Wayne | Tha Carter III
+Weyes Blood | Titanic Rising
+King Crimson | In the Court of the Crimson King
+Shakira | ¿Dónde Están los Ladrones?
+Taylor Swift | folklore
+Jay-Z | The Blueprint
+Minor Threat | Minor Threat | https://cdn-images.dzcdn.net/images/cover/4a083e05c36e89e3983b69c93c2b910c/500x500-000000-80-0-0.jpg
+Frank Ocean | Blonde
+Devo | Q: Are We Not Men? A: We Are Devo!
+Neil Young | On the Beach
+Silkk the Shocker | Charge It 2 Da Game
+Ani DiFranco | Up Up Up Up Up Up
+Big Brother & The Holding Company | Cheap Thrills
+Lauryn Hill | The Miseducation of Lauryn Hill
+Slint | Spiderland
+Slayer | Reign in Blood
+Offset | Set It Off
+Phoebe Bridgers | Punisher
+Public Image Ltd | Metal Box
+Lil Yachty | Lil Boat
+Grateful Dead | Europe 72
+Spinal Tap | Smell the Glove | caa
+
+[billboard] Billboard | https://www.billboard.com/photos/best-album-covers-of-all-time/ | ranking
+The Velvet Underground | The Velvet Underground & Nico
+The Beatles | Abbey Road
+Patti Smith | Horses
+The Notorious B.I.G. | Ready to Die
+Led Zeppelin | Led Zeppelin
+Pink Floyd | The Dark Side of the Moon
+Cyndi Lauper | She's So Unusual
+Public Enemy | Fear of a Black Planet
+Elvis Presley | Elvis Presley
+N.W.A | Straight Outta Compton
+The Beatles | Sgt. Pepper's Lonely Hearts Club Band
+Nas | Illmatic
+Hole | Live Through This
+Nirvana | Nevermind
+Kendrick Lamar | To Pimp a Butterfly
+The Clash | London Calling
+Santana | Abraxas
+Judas Priest | British Steel
+Joy Division | Unknown Pleasures
+Duran Duran | Rio
+Miles Davis | Bitches Brew
+Bob Marley & The Wailers | Rastaman Vibration
+Ramones | Ramones
+The Rolling Stones | Sticky Fingers
+David Bowie | Aladdin Sane
+Funkadelic | One Nation Under a Groove
+Grace Jones | Island Life | caa
+A Tribe Called Quest | The Low End Theory
+Iron Maiden | Killers
+Janis Joplin | Pearl
+Bruce Springsteen | Born in the U.S.A.
+Aretha Franklin | I Never Loved a Man the Way I Love You
+Rosalía | El Mal Querer
+Blondie | Parallel Lines
+SOPHIE | Oil of Every Pearl's Un-Insides
+Sex Pistols | Never Mind the Bollocks, Here's the Sex Pistols
+Kenny Rogers | The Gambler
+Marvin Gaye | What's Going On
+Drake | If You're Reading This It's Too Late
+Bad Bunny | Un Verano Sin Ti
+Kanye West | My Beautiful Dark Twisted Fantasy
+SZA | SOS
+Metallica | Master of Puppets
+The Slits | Cut | caa
+Betty Davis | They Say I'm Different
+The Roots | Things Fall Apart
+Lana Del Rey | Norman Fucking Rockwell!
+Joni Mitchell | Hejira
+Madonna | True Blue
+Taylor Swift | 1989
+BTS | Map of the Soul: 7 ~ The Journey
+FKA Twigs | LP1
+The White Stripes | Elephant
+Rosanne Cash | King's Record Shop
+Japanese Breakfast | Jubilee
+Megadeth | Peace Sells… But Who's Buying?
+Johnny Cash | American IV: The Man Comes Around
+Yoko Ono | Season of Glass
+Young Thug | Jeffery
+f(x) | Pink Tape | https://cdn-images.dzcdn.net/images/cover/a8102d3c84a77d6339676982e07617b6/500x500-000000-80-0-0.jpg
+Beyoncé | Beyoncé
+No Doubt | Tragic Kingdom
+Nicki Minaj | The Pinkprint
+Lady Gaga | The Fame Monster
+T. Rex | The Slider
+Fleetwood Mac | Rumours
+Janet Jackson | Rhythm Nation 1814
+Rihanna | Anti
+Blink-182 | Enema of the State
+Rodgers & Hart | Smash Hits by Rodgers & Hart | https://cdn-images.dzcdn.net/images/cover/22b1dcfe971ebe42fe35a64a104ac332/500x500-000000-80-0-0.jpg
+Roxy Music | For Your Pleasure
+Whitney Houston | Whitney Houston
+Jay-Z | The Black Album
+Elton John | Goodbye Yellow Brick Road
+Outkast | Stankonia
+Haruomi Hosono | Philharmony
+Loretta Lynn | Van Lear Rose
+Cardi B | Invasion of Privacy
+J. Cole | 2014 Forest Hills Drive
+Chance the Rapper | Acid Rap
+Funkadelic | Maggot Brain
+Mary J. Blige | My Life
+Emmylou Harris | Blue Kentucky Girl
+Prince | Dirty Mind
+Missy Elliott | Under Construction
+RM | Indigo
+Billie Holiday | Lady in Satin
+Tyler, the Creator | IGOR
+Lizzo | Cuz I Love You
+Carole King | Tapestry
+Roberta Flack | First Take
+Fela Kuti | No Agreement
+Gloria Estefan | Mi Tierra
+Lil' Kim | Hard Core
+A$AP Rocky | Long. Live. A$AP
+Kate Bush | The Dreaming
+Pistol Annies | Interstate Gospel
+Ariana Grande | Sweetener
+Beyoncé | Lemonade
+Aretha Franklin | Young, Gifted and Black
+
+[udiscover] uDiscover Music | https://www.udiscovermusic.com/stories/the-100-greatest-album-covers/ | ranking
+Beastie Boys | Paul's Boutique
+The Clash | London Calling
+Elvis Presley | Elvis Presley
+The Beatles | Sgt. Pepper's Lonely Hearts Club Band
+Big Brother & The Holding Company | Cheap Thrills
+The Rolling Stones | Let It Bleed
+Kendrick Lamar | To Pimp a Butterfly
+Herb Alpert & The Tijuana Brass | Whipped Cream & Other Delights
+John Coltrane | Blue Train
+Talking Heads | Little Creatures
+Patti Smith | Horses
+Frank Sinatra | Come Fly With Me
+Yes | Relayer
+Pixies | Surfer Rosa
+Ramones | Ramones
+Bruce Springsteen | Born to Run
+XTC | Go 2
+10cc | How Dare You!
+Santana | Lotus
+Cream | Disraeli Gears
+Uriah Heep | The Magician's Birthday
+The Who | Who's Next
+Nirvana | Nevermind
+Jethro Tull | Thick as a Brick
+David Bowie | The Next Day
+Miles Davis | Bitches Brew
+Janelle Monáe | Dirty Computer
+Kate Bush | The Kick Inside
+David Bowie | "Heroes"
+The Louvin Brothers | Satan is Real
+Ohio Players | Climax
+The Smashing Pumpkins | Adore
+Steely Dan | Pretzel Logic
+Fleetwood Mac | Rumours
+A Tribe Called Quest | Midnight Marauders
+Grace Jones | Island Life
+Oasis | Definitely Maybe
+PJ Harvey | To Bring You My Love
+The Rascals | Once Upon a Dream
+Humble Pie | Rock On
+Taylor Swift | 1989
+Utopia | Swing to the Right
+Blondie | Parallel Lines
+Chelsea Wolfe | Hiss Spun
+Hüsker Dü | Warehouse: Songs and Stories
+Pink Floyd | Animals
+Wendy Carlos | Switched-On Bach
+The Dave Brubeck Quartet | Time Out
+Ian Dury | New Boots and Panties!!
+Elton John | Don't Shoot Me I'm Only the Piano Player
+Dave Mason | Alone Together
+Small Faces | Ogden's Nut Gone Flake
+Led Zeppelin | Led Zeppelin II
+Thelonious Monk | Underground
+10cc | Ten Out Of 10
+Madonna | Madonna
+The Mamas & The Papas | If You Can Believe Your Eyes and Ears
+Metallica | …And Justice For All
+Pink Floyd | Ummagumma
+The Beatles | Meet the Beatles!
+Family | Fearless
+Funkadelic | Maggot Brain
+Joy Division | Unknown Pleasures
+Eric B. & Rakim | Paid in Full
+Aerosmith | Draw the Line
+Alice Cooper | School's Out
+The Beatles | Yesterday and Today
+Joe Jackson | I'm the Man
+Marvin Gaye | I Want You
+The Beatles | Abbey Road
+Rush | Moving Pictures
+The Pogues | Peace and Love
+The Mothers of Invention | We're Only In It for the Money
+Talking Heads | Speaking in Tongues
+Black Flag | My War
+Elvis Presley | 50,000,000 Elvis Fans Can't Be Wrong
+Kanye West | Yeezus
+Moby Grape | Wow
+King Crimson | In the Court of the Crimson King
+Slayer | Reign in Blood
+James Brown | Hell
+Cocteau Twins | Heaven or Las Vegas
+Quincy Jones | The Dude
+Dr. Dre | The Chronic
+The Go-Go's | Beauty and the Beat
+The Miracles | Hi, We're The Miracles
+The Velvet Underground | The Velvet Underground & Nico
+Public Image Ltd | The Flowers of Romance
+The Rolling Stones | Their Satanic Majesties Request
+Courtney Love | America's Sweetheart
+The Cars | Candy-O
+Geto Boys | We Can't Be Stopped
+Parliament | Mothership Connection
+Billie Eilish | When We All Fall Asleep, Where Do We Go?
+Jefferson Airplane | Long John Silver
+Nick Lowe | Jesus of Cool
+Ol' Dirty Bastard | Return to the 36 Chambers: The Dirty Version
+The Rolling Stones | Beggars Banquet
+Bee Gees | Odessa
+Flamin' Groovies | Supersnazz
+
+[musicradar] MusicRadar | https://www.musicradar.com/news/guitars/the-50-greatest-album-covers-of-all-time-444093 | ranking
+Pink Floyd | The Dark Side of the Moon
+Nirvana | Nevermind
+The Beatles | Sgt. Pepper's Lonely Hearts Club Band
+The Clash | London Calling
+Rage Against The Machine | Rage Against The Machine
+Iron Maiden | The Number Of The Beast
+The Beatles | The Beatles (The White Album)
+Joy Division | Unknown Pleasures
+King Crimson | In the Court of the Crimson King
+Pink Floyd | Animals
+The Rolling Stones | Sticky Fingers
+Led Zeppelin | Physical Graffiti
+The Velvet Underground | The Velvet Underground & Nico
+Sex Pistols | Never Mind the Bollocks, Here's the Sex Pistols
+Bruce Springsteen | Born to Run
+Captain Beefheart | Trout Mask Replica
+Aphex Twin | Richard D James Album
+Battles | Mirrored
+Pixies | Surfer Rosa
+Spiritualized | Ladies And Gentlemen We Are Floating In Space
+New Order | Power, Corruption & Lies
+Beastie Boys | Licensed to Ill
+Sonic Youth | Daydream Nation
+Sly & The Family Stone | There's a Riot Goin' On
+Talking Heads | Remain in Light
+The Beatles | Abbey Road
+Fleetwood Mac | Rumours
+Led Zeppelin | Houses Of The Holy
+The Rolling Stones | Let It Bleed
+David Bowie | Aladdin Sane
+The Beatles | Revolver
+The Beach Boys | Pet Sounds
+Ramones | Ramones
+Kanye West | My Beautiful Dark Twisted Fantasy
+Bob Marley & The Wailers | Catch a Fire
+The Beatles | With The Beatles
+Eagles | Hotel California
+The Beatles | Rubber Soul
+Lou Reed | Transformer
+Elvis Presley | Elvis Presley
+Lil Wayne | Tha Carter III
+The Strokes | Is This It
+Blur | Parklife
+David Bowie | Diamond Dogs
+Patti Smith | Horses
+Grace Jones | Slave To The Rhythm | caa
+Bob Dylan | The Freewheelin' Bob Dylan
+Miles Davis | Bitches Brew
+The Mothers of Invention | Weasels Ripped My Flesh
+Dire Straits | Brothers In Arms
+
+[topradio] Top Radio | https://www.topradio.es/statics/articles/portadas-de-albumes-en-espanol-mas-iconicas.html | lista | es
+Camarón | La Leyenda del Tiempo
+Rosalía | El Mal Querer
+Soda Stereo | Canción Animal
+Café Tacvba | Re
+Soda Stereo | Doble Vida
+Santana | Abraxas
+Héroes del Silencio | Senderos de Traición
+Mecano | Descanso Dominical
+Shakira | ¿Dónde Están los Ladrones?
+
+[ticketea] Plantastic (Ticketea) | http://blog.ticketea.com/mejores-portadas-discos-espanoles | lista | es
+Camarón | La Leyenda del Tiempo
+Rusos Blancos | Museo del Romanticismo
+M Clan | Delta
+Jarabe de Palo | De Vuelta y Vuelta
+Bunbury | Hellville de Luxe
+Kase.O | El Círculo
+Triángulo de Amor Bizarro | Salve Discordia
+Zahara | Santa
+Los Planetas | Una Semana en el Motor de un Autobús
+Triana | Un Encuentro
+Extremoduro | Para Todos los Públicos
+
+[viniland] Viniland | https://viniland.me/2017/06/29/cinco-portadas-iconicas-del-pop-espanol/ | lista | es
+Nacha Pop | Buena Disposición
+La Mode | El Eterno Femenino
+Leño | Corre, Corre
+Radio Futura | La Canción de Juan Perro
+Los Planetas | Super 8
+
+[bandaelastica] La Banda Elástica | https://labandaelastica.com/listas/discos-de-rock-en-espanol-el-origen-secreto-de-las-portadas/ | lista | es
+Radio Futura | La Canción de Juan Perro
+Santa Sabina | Santa Sabina | caa
+Soda Stereo | Canción Animal
+Los Tres | La Espada & la Pared
+Héroes del Silencio | El Espíritu del Vino
+Charly García | Clics Modernos
+Virus | Locura
+
+[canalcapital] Canal Capital | https://www.canalcapital.gov.co/actualidad/15-portadas-iconicas-que-cambiaron-la-historia-de-la-musica/ | lista | es
+The Beatles | Sgt. Pepper's Lonely Hearts Club Band
+Pink Floyd | The Dark Side of the Moon
+The Velvet Underground | The Velvet Underground & Nico
+Nirvana | Nevermind
+The Rolling Stones | Sticky Fingers
+Soda Stereo | Signos
+Caetano Veloso | Tropicália ou Panis et Circencis | https://cdn-images.dzcdn.net/images/cover/63d660d9ac51e163091f381435767a80/500x500-000000-80-0-0.jpg
+The Clash | London Calling
+David Bowie | Aladdin Sane
+Joy Division | Unknown Pleasures
+Juan Gabriel | Recuerdos, Vol. II | https://cdn-images.dzcdn.net/images/cover/19732c3e8d862670684f3c3bc24218c3/500x500-000000-80-0-0.jpg
+Fania All-Stars | Live at Yankee Stadium | https://cdn-images.dzcdn.net/images/cover/994f33ae88bc635faf04c36fa33d8f98/500x500-000000-80-0-0.jpg
+Kendrick Lamar | To Pimp a Butterfly
+Café Tacvba | Re
+Aterciopelados | El Dorado
