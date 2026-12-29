@@ -2,6 +2,26 @@
 
 Juego web: aparece la portada de un disco muy difuminada y se va volviendo nítida poco a poco. Hay que acertar el disco entre 4 opciones; cuanto antes aciertes, más puntos.
 
+**[Instalación](#instalación)** · **[Uso](#uso)** · [Documentación](https://volteret4.github.io/docs/proyectos/caratulas_difusas/)
+
+## Instalación
+
+No hace falta: se juega en la web. Para tener tu propia copia:
+
+```bash
+git clone https://github.com/volteret4/caratulas_difusas.git && cd caratulas_difusas
+```
+
+```bash
+python3 -m http.server 8000
+```
+
+Se abre en <http://localhost:8000>.
+
+## Uso
+
+**Versión pública:** <https://volteret4.github.io/caratulas_difusas/>. Pulsa una de las cuatro opciones en cuanto reconozcas la portada. También hay un modo solo con [portadas icónicas](#portadas-icónicas).
+
 ## Añadir discos
 
 1. Añade líneas `Artista | Álbum` a `tools/albums.txt`.
@@ -17,9 +37,3 @@ Las listas están en `tools/iconic.txt` (una sección por web; el formato se exp
 ## Ajustes
 
 En `index.html`: `ROUNDS` (rondas por partida), `DURATION` (ms hasta quedar nítida) y `MAX_BLUR` (desenfoque inicial).
-
-## Probar en local
-
-```bash
-python3 -m http.server 8000
-```
